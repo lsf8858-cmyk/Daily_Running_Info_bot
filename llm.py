@@ -46,6 +46,7 @@ PROVIDERS = {
 }
 
 _resolved_model: str | None = None
+_tried_models: set[str] = set()
 
 
 def provider_name() -> str:
@@ -67,14 +68,16 @@ def _api_key() -> str:
     return key
 
 
-def _pick_model_from_list() -> str:
-    """預設模型不存在時，從供應商的模型清單挑一個合適的。"""
+def _pick_model_from_list(exclude: set[str] | None = None) -> str:
+    """從供應商的模型清單挑一個合適的（可排除已失敗或塞車的模型）。"""
     cfg = settings()
+    exclude = exclude or set()
     r = requests.get(cfg["models_url"], headers={"Authorization": f"Bearer {_api_key()}"},
                      timeout=30)
     r.raise_for_status()
     ids = [m["id"].removeprefix("models/") for m in r.json().get("data", [])]
-    ok = [i for i in ids if not any(a in i.lower() for a in cfg["avoid"])]
+    ok = [i for i in ids
+          if i not in exclude and not any(a in i.lower() for a in cfg["avoid"])]
     for kw in cfg["prefer"]:
         hits = [i for i in ok if kw in i.lower()]
         if hits:
@@ -97,8 +100,9 @@ def model_name() -> str:
 def _openai_compatible(system: str, user: str, max_tokens: int) -> str:
     global _resolved_model
     cfg = settings()
+    current_model = model_name()
     body = {
-        "model": model_name(),
+        "model": current_model,
         "max_tokens": max_tokens,
         "temperature": 0.2,
         "messages": [{"role": "system", "content": system},
@@ -109,9 +113,10 @@ def _openai_compatible(system: str, user: str, max_tokens: int) -> str:
     r = requests.post(cfg["url"], json=body, timeout=240,
                       headers={"Authorization": f"Bearer {_api_key()}",
                                "Content-Type": "application/json"})
-    if r.status_code in (400, 404) and "model" in r.text.lower() and not _resolved_model:
-        _resolved_model = _pick_model_from_list()
-        print(f"  模型 {body['model']} 無法使用，自動改用 {_resolved_model}", flush=True)
+    if r.status_code in (400, 404) and "model" in r.text.lower():
+        _tried_models.add(current_model)
+        _resolved_model = _pick_model_from_list(exclude=_tried_models)
+        print(f"  模型 {current_model} 無法使用，自動改用 {_resolved_model}", flush=True)
         return _openai_compatible(system, user, max_tokens)
     if r.status_code in (429, 500, 502, 503, 529):
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
@@ -136,15 +141,29 @@ def _claude(system: str, user: str, max_tokens: int) -> str:
 
 
 def call_llm(system: str, user: str, max_tokens: int = 8000) -> str:
+    global _resolved_model
     fn = _claude if provider_name() == "claude" else _openai_compatible
+    waits = [15, 30, 60, 90]  # 最多嘗試 5 次，遇 503 逐步拉長等待時間
     last = None
-    for attempt in range(4):
+    for attempt in range(len(waits) + 1):
         try:
             return fn(system, user, max_tokens)
         except Exception as e:
             last = e
-            wait = 65 if "429" in str(e) else 10 * (attempt + 1)
-            print(f"  {provider_name()} 第 {attempt + 1} 次失敗：{str(e)[:200]}；{wait} 秒後重試",
+            if attempt >= len(waits):
+                break
+            err_str = str(e)
+            # 若連續 2 次遇 503/529，嘗試切換到同供應商的下一個可用模型
+            if attempt == 1 and ("503" in err_str or "529" in err_str) and "models_url" in settings():
+                try:
+                    cur = model_name()
+                    _tried_models.add(cur)
+                    _resolved_model = _pick_model_from_list(exclude=_tried_models)
+                    print(f"  模型 {cur} 持續過載，改用備用模型 {_resolved_model}", flush=True)
+                except Exception:
+                    pass
+            wait = 65 if "429" in err_str else waits[attempt]
+            print(f"  {provider_name()} 第 {attempt + 1} 次失敗：{err_str[:200]}；{wait} 秒後重試",
                   flush=True)
             time.sleep(wait)
     raise RuntimeError(f"{provider_name()} API 失敗：{last}")
