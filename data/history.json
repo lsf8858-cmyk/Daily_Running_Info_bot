@@ -1,1 +1,41 @@
-{"last_sent_date": "", "sent": []}
+{
+ "last_sent_date": "2026-12-15",
+ "sent": [
+  {
+   "date": "2026-12-15",
+   "url": "https://www.knews.com.tw/news/0086C68FEDC36E24041F7246A1A4C536",
+   "title": "記者 林芳如, 賴昀岫",
+   "event_key": "中聯沙拉油苯駢芘超標"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://health.tvbs.com.tw/medical/368128",
+   "title": "標榜天然、專櫃全破功！口紅全數驗出重金屬 醫示警：缺「2營養」小腸吸鉛率暴衝",
+   "event_key": "口紅抽檢驗出鉛等重金屬"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://n.yam.com/Article/20261215375184",
+   "title": "北市抽驗28件生鮮水產 遠東Café旭蟹鎘超標已下架 最高可罰300萬",
+   "event_key": "遠東Café旭蟹鎘超標"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMmFZNnU1eHQ3WTVfbjBzMmdWd1V1YmgtVDlzUzUydklUVnFlYmNvdlRkam9qS3JkcGZ3ZVFYQ1JuX2gxUUFhM3BzNDdWNDR3Y3ZTZXRVUU1zUGpEUWhqRg?oc=5",
+   "title": "Mercury and Air Toxics Standards (MATS): Regulatory Developments and Presidential Exemptions",
+   "event_key": "美國MATS法規進展研析"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONTczeXlwUVVVcU1ySWR4MGlTYlV4VFB3OWlZbXBnTzFHN3ZQamFDOUNBeHJTYlg5cUVHTjVkTTRQYUx3YTN4emxQT1JLQjNhaGNqejFwY3doYVhDazBpSDVmZm5QZ0FZampGZ0c2TngwTnpmbHNGQ2FGLUtKMEtuSmlHR012Z1BoQUQyX2FfaDR5WFgxeXNnTUd5QnJQTzFMeEtKTHNDTlJEeWZkVWFFODZFd0Z2cjlIOXZ2UklSRTV5V1QwY0RZUjE3Q252bmdDV09qMkhEc1RIcTQ?oc=5",
+   "title": "The Mercury Rule Lives To Fight Another Day: Vacatur Is Very Much Out Of Fashion",
+   "event_key": "美國汞管制法規訴訟評析"
+  },
+  {
+   "date": "2026-12-15",
+   "url": "https://www.miragenews.com/ice-cores-trace-montana-plants-toxic-metals-1793863/",
+   "title": "Ice Cores Trace Montana Plant's Toxic Metals Across North America",
+   "event_key": "冰芯重金屬大氣沉降研究"
+  }
+ ]
+}
