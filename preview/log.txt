@@ -1,17 +1,10 @@
-[運動筆記] 解析到 166 場賽事
-[運動筆記] 第一次執行：已記錄 166 場既有賽事，之後只推新上架的
-[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/marathon
-[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/half-marathon
-[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/ultramarathon
-[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/10k
-[Ahotu] 0/4 頁成功，共 0 場賽事卡片
-[Ahotu] 第一次執行：已記錄 0 場既有賽事
-[Ahotu] 候選 0 場
-[國外] 候選 60 則
-[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[運動筆記] 解析到 167 場賽事
+[運動筆記] 第一次執行：已記錄 167 場既有賽事，之後只推新上架的
+[Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
+[RSS 失敗] google https://news.google.com/rss/search?q=marathon+registration+opens+when%3A2d&hl=en-US&gl=US&… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=marathon+registration+opens+when%3A2d&hl=en-US&gl=US&ceid=US:en
+[RSS 失敗] google https://news.google.com/rss/search?q=Gold+Coast+Marathon+entries+when%3A2d&hl=en-US&gl=US&… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Gold+Coast+Marathon+entries+when%3A2d&hl=en-US&gl=US&ceid=US:en
+[國外] 候選 60 則（其中報名／抽籤類 11 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；15 秒後重試
 [LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
   "error": {
     "code": 503,
@@ -20,13 +13,17 @@
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；60 秒後重試
-[LLM] gemini / gemini-flash-latest
-[LLM] gemini / gemini-flash-latest
-[國內] 候選 60 則
-[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini/gemini-flash-lite-latest 第 1 次失敗：HTTP 503 {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-lite-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
 [LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
   "error": {
     "code": 429,
@@ -38,8 +35,37 @@
 [LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
 [LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
 [LLM] gemini / gemini-flash-lite-latest
-[LLM] gemini / gemini-flash-latest
-[Flex] 15,456 bytes
+[RSS 失敗] google https://news.google.com/rss/search?q=%E8%B7%91%E8%80%85+%E8%A8%93%E7%B7%B4+when%3A2d&hl=zh… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E8%B7%91%E8%80%85+%E8%A8%93%E7%B7%B4+when%3A2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+[國內] 候選 60 則
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini / gemini-flash-lite-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini / gemini-flash-lite-latest
+[封面] 插圖庫沒有可用的圖，使用預設封面
+[Flex] 20,431 bytes
 
 ===== 國內新開放報名（1 場，顯示 1）=====
 ・[已開放報名] 2027中興新村半程馬拉松-興想事成｜116/05/23（日）｜南投縣｜21K/10K/5K/3K｜報名 12/15 11:00 ～ 03/31 23:59
@@ -48,17 +74,17 @@
 ===== 國外新開放報名（0 場）=====
 
 ===== 新聞 國外 3／國內 3 =====
-・第54屆日本航空檀香山馬拉松誕生歷史性冠軍（KITV）
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ1RrdjloeFF6MTY3aDV4aUFBRjBLTlptRnB3UUpyLVUzd0I0WUF6M0pmV0NGRU03Ylp6QlluYzRXRlpibEd5LUR2dk1UY1haYmFlSXhCZFRxZzVBX0kwclZwcnhKR3FoMEtJNVBPMWR2Z2Z5TkRma2hPdE9iblhPcUdYaGRYbmx6MlhQOUNFeFp6b3NWbWJLMUpTUEVrdEF5VFdCcGZPNnN6MDdVWHIzT21zUmRhWlpkd0lyYk1leG5ZYU56SmJJaVdnUy0?oc=5
-・UTMB白朗峰宣布2027年重大變革：TDS路線反轉且終點規劃擴展（Sportzhub）
+・2027年瓦倫西亞馬拉松抽籤開跑：關鍵日期、中籤率與費用（Marathon Journal）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TmdVazBwZWhEYmxqVElpdWwxckxYLWpFQjkyM3BySG42RUdqc1VuMUNxMUdFakpyYXpLUEFrQXl1SkFzaXl0cUduRjFaOTNfbzRNeFFBcE83TWcyWFFaVW5HZnk5WmhNOFE?oc=5
+・UTMB蒙布朗公布2027年重大變革，TDS賽道反向並擴大終點範圍（Sportzhub）
   https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1BreFFwMDNtRGItUS1YUThLbGtJSFJXVDQ5SktCajgzSERxLXdQOExfZnpsZHdqdWsySnZkQ0VyNGhsWUt6b3E0MlAxWjQ3cEFxNC1hTzRiTEMwYWJrUVVYRldlWlNJeTA2MnE0UkVLMy1odXhDeVZ0ZmJMSU5HR1FPdVdGREQ1NEZ1R2xwWkttRFcyOV9NUjNITVhLOFd6WU9nbVo4bjdOcGVHcXRTbzhQaG8wVmFIUk9BMXBPdXR2a2ROTDNyUG1RbzJmMHZjZEswVA?oc=5
-・肯亞跑者因醫療文件問題遭追加禁賽4年（Marathon Handbook）
-  https://news.google.com/rss/articles/CBMickFVX3lxTE5nazBRcnZrTDEya0U2MmxfWnY5SkFfZnUxcE03SEdEWHFBWFhYbUNSZTg2RzAxeTNoS2tDVlFJdUN3ZkdxZ2x4UWpWUXRJYjFIT0kzMURLdjh1QXVFWDhtbDA3QjBQTGp4bFlveUc4a0tXZw?oc=5
-・謝國樑與4,000跑者迎晨曦基隆半程馬拉松跑出港灣城市魅力（基隆市政府）
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HcG5TT3pLS19UbDVkaUhSS0tMcUZxSlNCd1NNaDBib1Y2MGZuQ0pPN3l0TlNkNWtobFRlRzVkYjZNYWNianMtLTAzNnRSUWVROXc3cXd1cFEyT0Q3R3c?oc=5
-・TEL Taiwan連三年贊助2026新竹城市馬拉松熱血落幕（UDN）
-  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HcVJsV3R6Nzl5aUVNYk1YQ09RbktnWFM2NGFrZ05WUnIwNnE3Sm5JajV4c1pwb2tsTElGMTRVeDUzdVk3R1V2b0N0VUxJWVdD0gFWQVVfeXFMUDVkX3lPNnFJZG9rbzNHaDFQa3dRS2lUdUtfVHcycHZTWlNmWUZLRE5UTWRjY3BId0tVc3hSdnFLV2N0cjJ3Q2NhdENIeW93VnZBckVhNFE?oc=5
-・台中后里「母子鱷魚40週年馬拉松」登場 逾1,500名跑者挑戰山城美景（品傳媒）
-  https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzM2xfdXZEeUVlS1Y1NVkyS2dJcUdIcUhweUdEaDNsQTdkYVlnZXowemZQckhuVDlCemRDM0RVS25GTU9VcXN5akUtZGg0dms?oc=5
+・巴黎聖日耳曼將「We Run」賽事系列帶到亞洲，首屆新加坡站2027年濱海灣登場（SportPlus.sg）
+  https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa29KM3VrSWFENlRlNTdkVUdObTFXRDhlRV9vdlktTTVGU2VOU3MtSFZaRFJMei0xRlBZZVRLLWxvLUp1anVJSC1GU05GQUJHcFhMNThyNFlqM3p1MVljc2RSSjN4bzI4dFRLU19IYldfcnNnVlBKSklBaHlXOVhQdWd2M2VzYjREVWp1ZVNnRjZrOU5sVmlpRl8xMGVzMEhrdU5QZU1oV0VqQk1BaFV1MWVKWmkwdmJxQWtZRnIyOTVDNFlsYnRvQ0M5TzdlMTV2WDF4eXVwOA?oc=5
+・台北馬拉松周末登場預計上萬人參與 北捷20日提前1小時營運（聯合新聞網）
+  https://udn.com/news/story/7005/9943064
+・台北大佳河濱公園3月27日舉辦Global 6K For Water公益路跑 即日起報名至12月31日止（LIFE 生活網）
+  https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUDJDR0ZxNzdURVhwN1FWbUo3dEJLeTVZWmlvOF85Q3g5c2stQTlYZUxxcjFmZzBsbC1BZ3piOVlMQ0FXTGxRMEVxa0RBSVpSMkhZRllnVUlwMUluVmx2ejY4Ui1Gb2RpNTlqN2trbEMxaHZ4X1JQRmx2cDdqSDl0M015MkFEMFVxcEREOW9GZWZKbmJwOFZBckpRQjEwZTdDbnVOMGtQRkRSd0dqUm82UEVpWnhQUGZVVjhSOWZDUzJaU1NoYmFaRk5uYzRYQ2cxYm14bzBqalZkeWdUTVlickhkS2hiTmRRNnY1T0kyZw?oc=5
+・東京威力科創連3年贊助新竹馬拉松 總裁仲間誠二親自挑戰半馬、逾300名員工響應（鏡週刊Mirror Media）
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tdHFkZ2p2QkhDREo3d05vaFMxSjM2R1NURkFfUmFpS05PbHJtb3JsRXhVMkVUVFRaY1VDMkVvUmJjRkQ3b01yTC1FTTlwREJ0bkpwaDZ6T1FHTWEzSGRYVjMyTUQ?oc=5
 
 [DRY RUN] 未推播、未寫入歷史；Flex JSON 已存成 flex_preview.json

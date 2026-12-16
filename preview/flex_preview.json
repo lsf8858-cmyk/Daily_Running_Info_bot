@@ -5,43 +5,164 @@
   "contents": [
    {
     "type": "bubble",
-    "size": "giga",
+    "size": "mega",
     "header": {
      "type": "box",
      "layout": "vertical",
-     "backgroundColor": "#E65100",
-     "paddingAll": "14px",
+     "backgroundColor": "#8CC5A0",
+     "paddingTop": "14px",
+     "paddingBottom": "10px",
+     "paddingStart": "16px",
+     "paddingEnd": "16px",
      "contents": [
       {
        "type": "text",
-       "text": "🇹🇼 國內新開放報名",
+       "text": "🌸 今日路跑小報",
        "wrap": true,
        "size": "lg",
-       "weight": "bold",
-       "color": "#FFFFFF"
+       "color": "#FFFFFF",
+       "weight": "bold"
       },
       {
        "type": "text",
-       "text": "115年12月16日｜共 1 場｜資料來源：運動筆記",
+       "text": "115年12月16日（三）｜國內新開放報名 1 場",
        "wrap": true,
-       "size": "xs",
-       "color": "#FFFFFFCC"
+       "size": "xxs",
+       "color": "#FFFFFFE6"
+      },
+      {
+       "type": "box",
+       "layout": "horizontal",
+       "spacing": "xs",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F9D98C",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#A9D8E8",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#B8E0C2",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F6C49B",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F9D98C",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#A9D8E8",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#B8E0C2",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F6C49B",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        }
+       ]
       }
      ]
     },
     "body": {
      "type": "box",
      "layout": "vertical",
-     "paddingAll": "10px",
+     "spacing": "md",
+     "paddingAll": "12px",
+     "backgroundColor": "#FFF8EC",
      "contents": [
+      {
+       "type": "text",
+       "text": "🇹🇼 國內新開放報名",
+       "wrap": true,
+       "size": "sm",
+       "color": "#F29CA3",
+       "weight": "bold"
+      },
       {
        "type": "box",
        "layout": "vertical",
        "spacing": "xs",
        "paddingAll": "10px",
-       "cornerRadius": "md",
-       "backgroundColor": "#FFF8F1",
-       "margin": "md",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#F6D5D8",
+       "borderWidth": "1px",
        "action": {
         "type": "uri",
         "label": "報名頁",
@@ -49,75 +170,101 @@
        },
        "contents": [
         {
-         "type": "text",
-         "text": "2027中興新村半程馬拉松-興想事成",
-         "wrap": true,
-         "size": "md",
-         "weight": "bold"
-        },
-        {
          "type": "box",
-         "layout": "baseline",
+         "layout": "horizontal",
          "spacing": "sm",
          "contents": [
           {
-           "type": "text",
-           "text": "已開放報名",
-           "wrap": true,
-           "size": "xxs",
-           "color": "#FFFFFF",
-           "flex": 0
+           "type": "box",
+           "layout": "baseline",
+           "flex": 0,
+           "backgroundColor": "#F29CA3",
+           "cornerRadius": "10px",
+           "paddingStart": "8px",
+           "paddingEnd": "8px",
+           "paddingTop": "2px",
+           "paddingBottom": "2px",
+           "contents": [
+            {
+             "type": "text",
+             "text": "已開放報名",
+             "wrap": true,
+             "size": "xxs",
+             "color": "#FFFFFF",
+             "weight": "bold",
+             "flex": 0
+            }
+           ]
+          },
+          {
+           "type": "filler"
           }
-         ],
-         "backgroundColor": "#E65100",
-         "cornerRadius": "sm",
-         "paddingStart": "6px",
-         "paddingEnd": "6px",
-         "paddingTop": "2px",
-         "paddingBottom": "2px",
-         "width": "90px"
+         ]
         },
         {
          "type": "text",
-         "text": "📅 116/05/23（日）　📍 南投縣",
+         "text": "2027中興新村半程馬拉松-興想事成",
          "wrap": true,
          "size": "sm",
-         "color": "#333333"
+         "color": "#5B4636",
+         "weight": "bold",
+         "maxLines": 2
+        },
+        {
+         "type": "text",
+         "text": "📅 5/23（日）　📍 南投縣",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636"
         },
         {
          "type": "text",
          "text": "🏃 21K / 10K / 5K / 3K",
          "wrap": true,
-         "size": "sm",
-         "color": "#333333"
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 1
         },
         {
          "type": "text",
          "text": "📝 報名 12/15 11:00 ～ 03/31 23:59",
          "wrap": true,
-         "size": "xs",
-         "color": "#666666"
-        },
-        {
-         "type": "text",
-         "text": "點此查看賽事與報名 ›",
-         "wrap": true,
          "size": "xxs",
-         "color": "#E65100",
-         "align": "end"
+         "color": "#9C8A7A"
         }
        ]
       }
      ]
     },
+    "styles": {
+     "header": {
+      "backgroundColor": "#8CC5A0"
+     },
+     "body": {
+      "backgroundColor": "#FFF8EC"
+     },
+     "footer": {
+      "backgroundColor": "#FFF8EC"
+     }
+    },
+    "hero": {
+     "type": "image",
+     "url": "https://raw.githubusercontent.com/lsf8858-cmyk/Daily_Running_Info_bot/main/assets/hero.jpg",
+     "size": "full",
+     "aspectRatio": "20:13",
+     "aspectMode": "cover"
+    },
     "footer": {
      "type": "box",
      "layout": "vertical",
+     "paddingAll": "10px",
+     "backgroundColor": "#FFF8EC",
      "contents": [
       {
        "type": "button",
-       "style": "secondary",
+       "style": "primary",
        "height": "sm",
+       "color": "#F29CA3",
        "action": {
         "type": "uri",
         "label": "運動筆記全部賽事",
@@ -129,756 +276,917 @@
    },
    {
     "type": "bubble",
-    "size": "giga",
+    "size": "mega",
     "header": {
      "type": "box",
      "layout": "vertical",
-     "backgroundColor": "#1565C0",
-     "paddingAll": "14px",
+     "backgroundColor": "#7EB8DA",
+     "paddingTop": "14px",
+     "paddingBottom": "10px",
+     "paddingStart": "16px",
+     "paddingEnd": "16px",
      "contents": [
       {
        "type": "text",
-       "text": "🌏 國外新開放報名",
+       "text": "🌏 國外路跑新聞",
        "wrap": true,
        "size": "lg",
-       "weight": "bold",
-       "color": "#FFFFFF"
+       "color": "#FFFFFF",
+       "weight": "bold"
       },
       {
        "type": "text",
-       "text": "115年12月16日｜AI 挑選｜資料來源：Ahotu",
-       "wrap": true,
-       "size": "xs",
-       "color": "#FFFFFFCC"
-      }
-     ]
-    },
-    "body": {
-     "type": "box",
-     "layout": "vertical",
-     "paddingAll": "10px",
-     "contents": [
-      {
-       "type": "text",
-       "text": "今天無法讀取 Ahotu 賽事行事曆（網站可能擋爬蟲或暫時無法連線）。",
-       "wrap": true,
-       "size": "sm",
-       "color": "#999999"
-      }
-     ]
-    },
-    "footer": {
-     "type": "box",
-     "layout": "vertical",
-     "contents": [
-      {
-       "type": "text",
-       "text": "賽事日期與報名費請以賽事官網為準",
+       "text": "115年12月16日（三）｜共 3 則",
        "wrap": true,
        "size": "xxs",
-       "color": "#999999",
-       "align": "center"
-      }
-     ]
-    }
-   },
-   {
-    "type": "bubble",
-    "size": "giga",
-    "header": {
-     "type": "box",
-     "layout": "vertical",
-     "backgroundColor": "#0B6E4F",
-     "paddingAll": "16px",
-     "contents": [
-      {
-       "type": "text",
-       "text": "📰 路跑新聞",
-       "wrap": true,
-       "size": "xl",
-       "weight": "bold",
-       "color": "#FFFFFF"
-      },
-      {
-       "type": "text",
-       "text": "115年12月16日（國外 3 則＋國內 3 則）",
-       "wrap": true,
-       "size": "xs",
-       "color": "#E0F2F1"
-      }
-     ]
-    },
-    "body": {
-     "type": "box",
-     "layout": "vertical",
-     "paddingAll": "12px",
-     "contents": [
-      {
-       "type": "text",
-       "text": "🌏 國外",
-       "wrap": true,
-       "size": "lg",
-       "weight": "bold",
-       "color": "#1565C0",
-       "margin": "lg"
+       "color": "#FFFFFFE6"
       },
       {
        "type": "box",
+       "layout": "horizontal",
+       "spacing": "xs",
+       "margin": "sm",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F9D98C",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#A9D8E8",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#B8E0C2",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F6C49B",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F9D98C",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#A9D8E8",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#B8E0C2",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F6C49B",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        }
+       ]
+      }
+     ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "12px",
+     "backgroundColor": "#FFF8EC",
+     "contents": [
+      {
+       "type": "box",
        "layout": "vertical",
-       "paddingAll": "12px",
-       "cornerRadius": "lg",
-       "backgroundColor": "#F7F9FA",
-       "borderColor": "#E0E0E0",
+       "spacing": "xs",
+       "paddingAll": "10px",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#D3E8F3",
        "borderWidth": "1px",
        "contents": [
         {
          "type": "box",
          "layout": "horizontal",
-         "spacing": "md",
+         "spacing": "sm",
          "contents": [
           {
            "type": "box",
-           "layout": "horizontal",
-           "spacing": "sm",
+           "layout": "vertical",
+           "flex": 0,
+           "width": "22px",
+           "height": "22px",
+           "cornerRadius": "11px",
+           "backgroundColor": "#7EB8DA",
+           "justifyContent": "center",
            "contents": [
             {
              "type": "text",
              "text": "1",
              "wrap": true,
-             "size": "sm",
-             "weight": "bold",
+             "size": "xs",
              "color": "#FFFFFF",
-             "flex": 0,
-             "align": "center",
-             "gravity": "center"
+             "weight": "bold",
+             "align": "center"
             }
-           ],
-           "backgroundColor": "#1565C0",
-           "cornerRadius": "md",
-           "paddingAll": "4px",
-           "width": "26px"
+           ]
           },
           {
            "type": "text",
-           "text": "第54屆日本航空檀香山馬拉松誕生歷史性冠軍",
+           "text": "2027年瓦倫西亞馬拉松抽籤開跑：關鍵日期、中籤率與費用",
            "wrap": true,
-           "size": "md",
+           "size": "sm",
+           "color": "#5B4636",
            "weight": "bold",
+           "maxLines": 2,
            "flex": 1
           }
          ]
         },
         {
          "type": "text",
-         "text": "KITV｜12/16 04:40",
+         "text": "💡 熱門賽事抽籤資訊，適合計畫海外參賽的跑者關注。",
          "wrap": true,
          "size": "xxs",
-         "color": "#888888"
+         "color": "#7EB8DA",
+         "maxLines": 1
+        },
+        {
+         "type": "text",
+         "text": "馬拉松雜誌報導瓦倫西亞馬拉松 2027 年抽籤開放，公布關鍵日期、中籤率與費用等資訊。",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 3
         },
         {
          "type": "box",
-         "layout": "vertical",
-         "spacing": "xs",
-         "margin": "md",
+         "layout": "horizontal",
          "contents": [
           {
            "type": "text",
-           "text": "🎯 為何被挑選",
+           "text": "Marathon Journal｜12/16",
+           "wrap": true,
+           "size": "xxs",
+           "color": "#9C8A7A",
+           "flex": 1,
+           "maxLines": 1,
+           "gravity": "center"
+          },
+          {
+           "type": "text",
+           "text": "看新聞 ›",
            "wrap": true,
            "size": "xs",
+           "color": "#7EB8DA",
            "weight": "bold",
-           "color": "#1565C0"
-          },
-          {
-           "type": "text",
-           "text": "指標賽事檀香山馬拉松邁入第54屆，迎來具歷史意義的冠軍選手。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          },
-          {
-           "type": "text",
-           "text": "📝 新聞摘要",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#1565C0",
-           "margin": "sm"
-          },
-          {
-           "type": "text",
-           "text": "第54屆日本航空檀香山馬拉松圓滿落幕，本屆賽事誕生了創下歷史紀錄的冠軍得主。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
+           "flex": 0,
+           "align": "end",
+           "gravity": "center"
           }
          ]
-        },
-        {
-         "type": "button",
-         "style": "link",
-         "height": "sm",
-         "margin": "sm",
-         "action": {
-          "type": "uri",
-          "label": "🔗 新聞連結",
-          "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ1RrdjloeFF6MTY3aDV4aUFBRjBLTlptRnB3UUpyLVUzd0I0WUF6M0pmV0NGRU03Ylp6QlluYzRXRlpibEd5LUR2dk1UY1haYmFlSXhCZFRxZzVBX0kwclZwcnhKR3FoMEtJNVBPMWR2Z2Z5TkRma2hPdE9iblhPcUdYaGRYbmx6MlhQOUNFeFp6b3NWbWJLMUpTUEVrdEF5VFdCcGZPNnN6MDdVWHIzT21zUmRhWlpkd0lyYk1leG5ZYU56SmJJaVdnUy0?oc=5"
-         }
         }
        ],
-       "margin": "md"
+       "action": {
+        "type": "uri",
+        "label": "看新聞",
+        "uri": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TmdVazBwZWhEYmxqVElpdWwxckxYLWpFQjkyM3BySG42RUdqc1VuMUNxMUdFakpyYXpLUEFrQXl1SkFzaXl0cUduRjFaOTNfbzRNeFFBcE83TWcyWFFaVW5HZnk5WmhNOFE?oc=5"
+       }
       },
       {
        "type": "box",
        "layout": "vertical",
-       "paddingAll": "12px",
-       "cornerRadius": "lg",
-       "backgroundColor": "#F7F9FA",
-       "borderColor": "#E0E0E0",
+       "spacing": "xs",
+       "paddingAll": "10px",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#D3E8F3",
        "borderWidth": "1px",
        "contents": [
         {
          "type": "box",
          "layout": "horizontal",
-         "spacing": "md",
+         "spacing": "sm",
          "contents": [
           {
            "type": "box",
-           "layout": "horizontal",
-           "spacing": "sm",
+           "layout": "vertical",
+           "flex": 0,
+           "width": "22px",
+           "height": "22px",
+           "cornerRadius": "11px",
+           "backgroundColor": "#7EB8DA",
+           "justifyContent": "center",
            "contents": [
             {
              "type": "text",
              "text": "2",
              "wrap": true,
-             "size": "sm",
-             "weight": "bold",
+             "size": "xs",
              "color": "#FFFFFF",
-             "flex": 0,
-             "align": "center",
-             "gravity": "center"
+             "weight": "bold",
+             "align": "center"
             }
-           ],
-           "backgroundColor": "#1565C0",
-           "cornerRadius": "md",
-           "paddingAll": "4px",
-           "width": "26px"
+           ]
           },
           {
            "type": "text",
-           "text": "UTMB白朗峰宣布2027年重大變革：TDS路線反轉且終點規劃擴展",
+           "text": "UTMB蒙布朗公布2027年重大變革，TDS賽道反向並擴大終點範圍",
            "wrap": true,
-           "size": "md",
+           "size": "sm",
+           "color": "#5B4636",
            "weight": "bold",
+           "maxLines": 2,
            "flex": 1
           }
          ]
         },
         {
          "type": "text",
-         "text": "Sportzhub｜12/16 07:37",
+         "text": "💡 知名越野賽事重大調整，牽動參賽規劃與賽道體驗。",
          "wrap": true,
          "size": "xxs",
-         "color": "#888888"
+         "color": "#7EB8DA",
+         "maxLines": 1
+        },
+        {
+         "type": "text",
+         "text": "UTMB 蒙布朗宣布 2027 年重大賽事調整，其中 TDS 賽道反向並擴大各項賽事終點範圍。",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 3
         },
         {
          "type": "box",
-         "layout": "vertical",
-         "spacing": "xs",
-         "margin": "md",
+         "layout": "horizontal",
          "contents": [
           {
            "type": "text",
-           "text": "🎯 為何被挑選",
+           "text": "Sportzhub｜12/16",
+           "wrap": true,
+           "size": "xxs",
+           "color": "#9C8A7A",
+           "flex": 1,
+           "maxLines": 1,
+           "gravity": "center"
+          },
+          {
+           "type": "text",
+           "text": "看新聞 ›",
            "wrap": true,
            "size": "xs",
+           "color": "#7EB8DA",
            "weight": "bold",
-           "color": "#1565C0"
-          },
-          {
-           "type": "text",
-           "text": "越野跑殿堂UTMB公布重大改制，賽道與終點調整備受越野跑者關注。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          },
-          {
-           "type": "text",
-           "text": "📝 新聞摘要",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#1565C0",
-           "margin": "sm"
-          },
-          {
-           "type": "text",
-           "text": "UTMB白朗峰宣布2027年將迎來重大變革，其中TDS組別將反轉賽道路線，賽事終點也將擴展規劃。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
+           "flex": 0,
+           "align": "end",
+           "gravity": "center"
           }
          ]
-        },
-        {
-         "type": "button",
-         "style": "link",
-         "height": "sm",
-         "margin": "sm",
-         "action": {
-          "type": "uri",
-          "label": "🔗 新聞連結",
-          "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1BreFFwMDNtRGItUS1YUThLbGtJSFJXVDQ5SktCajgzSERxLXdQOExfZnpsZHdqdWsySnZkQ0VyNGhsWUt6b3E0MlAxWjQ3cEFxNC1hTzRiTEMwYWJrUVVYRldlWlNJeTA2MnE0UkVLMy1odXhDeVZ0ZmJMSU5HR1FPdVdGREQ1NEZ1R2xwWkttRFcyOV9NUjNITVhLOFd6WU9nbVo4bjdOcGVHcXRTbzhQaG8wVmFIUk9BMXBPdXR2a2ROTDNyUG1RbzJmMHZjZEswVA?oc=5"
-         }
         }
        ],
-       "margin": "md"
+       "action": {
+        "type": "uri",
+        "label": "看新聞",
+        "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1BreFFwMDNtRGItUS1YUThLbGtJSFJXVDQ5SktCajgzSERxLXdQOExfZnpsZHdqdWsySnZkQ0VyNGhsWUt6b3E0MlAxWjQ3cEFxNC1hTzRiTEMwYWJrUVVYRldlWlNJeTA2MnE0UkVLMy1odXhDeVZ0ZmJMSU5HR1FPdVdGREQ1NEZ1R2xwWkttRFcyOV9NUjNITVhLOFd6WU9nbVo4bjdOcGVHcXRTbzhQaG8wVmFIUk9BMXBPdXR2a2ROTDNyUG1RbzJmMHZjZEswVA?oc=5"
+       }
       },
       {
        "type": "box",
        "layout": "vertical",
-       "paddingAll": "12px",
-       "cornerRadius": "lg",
-       "backgroundColor": "#F7F9FA",
-       "borderColor": "#E0E0E0",
+       "spacing": "xs",
+       "paddingAll": "10px",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#D3E8F3",
        "borderWidth": "1px",
        "contents": [
         {
          "type": "box",
          "layout": "horizontal",
-         "spacing": "md",
+         "spacing": "sm",
          "contents": [
           {
            "type": "box",
-           "layout": "horizontal",
-           "spacing": "sm",
+           "layout": "vertical",
+           "flex": 0,
+           "width": "22px",
+           "height": "22px",
+           "cornerRadius": "11px",
+           "backgroundColor": "#7EB8DA",
+           "justifyContent": "center",
            "contents": [
             {
              "type": "text",
              "text": "3",
              "wrap": true,
-             "size": "sm",
-             "weight": "bold",
+             "size": "xs",
              "color": "#FFFFFF",
-             "flex": 0,
-             "align": "center",
-             "gravity": "center"
+             "weight": "bold",
+             "align": "center"
             }
-           ],
-           "backgroundColor": "#1565C0",
-           "cornerRadius": "md",
-           "paddingAll": "4px",
-           "width": "26px"
+           ]
           },
           {
            "type": "text",
-           "text": "肯亞跑者因醫療文件問題遭追加禁賽4年",
+           "text": "巴黎聖日耳曼將「We Run」賽事系列帶到亞洲，首屆新加坡站2027年濱海灣登場",
            "wrap": true,
-           "size": "md",
+           "size": "sm",
+           "color": "#5B4636",
            "weight": "bold",
+           "maxLines": 2,
            "flex": 1
           }
          ]
         },
         {
          "type": "text",
-         "text": "Marathon Handbook｜12/16 03:24",
+         "text": "💡 知名球團舉辦亞洲首場路跑賽事，提供跑者新的海外參賽選擇。",
          "wrap": true,
          "size": "xxs",
-         "color": "#888888"
+         "color": "#7EB8DA",
+         "maxLines": 1
+        },
+        {
+         "type": "text",
+         "text": "巴黎聖日耳曼將「We Run」賽事系列帶到亞洲，於 2027 年在濱海灣舉辦首屆新加坡站。",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 3
         },
         {
          "type": "box",
-         "layout": "vertical",
-         "spacing": "xs",
-         "margin": "md",
+         "layout": "horizontal",
          "contents": [
           {
            "type": "text",
-           "text": "🎯 為何被挑選",
+           "text": "SportPlus.sg｜12/16",
+           "wrap": true,
+           "size": "xxs",
+           "color": "#9C8A7A",
+           "flex": 1,
+           "maxLines": 1,
+           "gravity": "center"
+          },
+          {
+           "type": "text",
+           "text": "看新聞 ›",
            "wrap": true,
            "size": "xs",
+           "color": "#7EB8DA",
            "weight": "bold",
-           "color": "#1565C0"
-          },
-          {
-           "type": "text",
-           "text": "選手因醫療文件問題遭重罰追加禁賽，提醒跑者關注誠信競賽與規範。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          },
-          {
-           "type": "text",
-           "text": "📝 新聞摘要",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#1565C0",
-           "margin": "sm"
-          },
-          {
-           "type": "text",
-           "text": "一名肯亞跑者因醫療證明文件問題，遭處以追加4年禁賽處分。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
+           "flex": 0,
+           "align": "end",
+           "gravity": "center"
           }
          ]
-        },
-        {
-         "type": "button",
-         "style": "link",
-         "height": "sm",
-         "margin": "sm",
-         "action": {
-          "type": "uri",
-          "label": "🔗 新聞連結",
-          "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nazBRcnZrTDEya0U2MmxfWnY5SkFfZnUxcE03SEdEWHFBWFhYbUNSZTg2RzAxeTNoS2tDVlFJdUN3ZkdxZ2x4UWpWUXRJYjFIT0kzMURLdjh1QXVFWDhtbDA3QjBQTGp4bFlveUc4a0tXZw?oc=5"
-         }
         }
        ],
-       "margin": "md"
+       "action": {
+        "type": "uri",
+        "label": "看新聞",
+        "uri": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa29KM3VrSWFENlRlNTdkVUdObTFXRDhlRV9vdlktTTVGU2VOU3MtSFZaRFJMei0xRlBZZVRLLWxvLUp1anVJSC1GU05GQUJHcFhMNThyNFlqM3p1MVljc2RSSjN4bzI4dFRLU19IYldfcnNnVlBKSklBaHlXOVhQdWd2M2VzYjREVWp1ZVNnRjZrOU5sVmlpRl8xMGVzMEhrdU5QZU1oV0VqQk1BaFV1MWVKWmkwdmJxQWtZRnIyOTVDNFlsYnRvQ0M5TzdlMTV2WDF4eXVwOA?oc=5"
+       }
+      }
+     ]
+    },
+    "styles": {
+     "header": {
+      "backgroundColor": "#8CC5A0"
+     },
+     "body": {
+      "backgroundColor": "#FFF8EC"
+     },
+     "footer": {
+      "backgroundColor": "#FFF8EC"
+     }
+    }
+   },
+   {
+    "type": "bubble",
+    "size": "mega",
+    "header": {
+     "type": "box",
+     "layout": "vertical",
+     "backgroundColor": "#F29CA3",
+     "paddingTop": "14px",
+     "paddingBottom": "10px",
+     "paddingStart": "16px",
+     "paddingEnd": "16px",
+     "contents": [
+      {
+       "type": "text",
+       "text": "🇹🇼 國內路跑新聞",
+       "wrap": true,
+       "size": "lg",
+       "color": "#FFFFFF",
+       "weight": "bold"
       },
       {
        "type": "text",
-       "text": "🇹🇼 國內",
+       "text": "115年12月16日（三）｜共 3 則",
        "wrap": true,
-       "size": "lg",
-       "weight": "bold",
-       "color": "#C62828",
-       "margin": "lg"
+       "size": "xxs",
+       "color": "#FFFFFFE6"
       },
       {
        "type": "box",
-       "layout": "vertical",
-       "paddingAll": "12px",
-       "cornerRadius": "lg",
-       "backgroundColor": "#F7F9FA",
-       "borderColor": "#E0E0E0",
-       "borderWidth": "1px",
+       "layout": "horizontal",
+       "spacing": "xs",
+       "margin": "sm",
        "contents": [
         {
          "type": "box",
-         "layout": "horizontal",
-         "spacing": "md",
-         "contents": [
-          {
-           "type": "box",
-           "layout": "horizontal",
-           "spacing": "sm",
-           "contents": [
-            {
-             "type": "text",
-             "text": "4",
-             "wrap": true,
-             "size": "sm",
-             "weight": "bold",
-             "color": "#FFFFFF",
-             "flex": 0,
-             "align": "center",
-             "gravity": "center"
-            }
-           ],
-           "backgroundColor": "#C62828",
-           "cornerRadius": "md",
-           "paddingAll": "4px",
-           "width": "26px"
-          },
-          {
-           "type": "text",
-           "text": "謝國樑與4,000跑者迎晨曦基隆半程馬拉松跑出港灣城市魅力",
-           "wrap": true,
-           "size": "md",
-           "weight": "bold",
-           "flex": 1
-          }
-         ]
-        },
-        {
-         "type": "text",
-         "text": "基隆市政府｜12/16 07:34",
-         "wrap": true,
-         "size": "xxs",
-         "color": "#888888"
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
         },
         {
          "type": "box",
          "layout": "vertical",
-         "spacing": "xs",
-         "margin": "md",
-         "contents": [
-          {
-           "type": "text",
-           "text": "🎯 為何被挑選",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#C62828"
-          },
-          {
-           "type": "text",
-           "text": "4,000名跑者齊聚基隆迎晨曦開跑，展現港灣賽事魅力。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          },
-          {
-           "type": "text",
-           "text": "📝 新聞摘要",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#C62828",
-           "margin": "sm"
-          },
-          {
-           "type": "text",
-           "text": "基隆半程馬拉松登場，市長謝國樑與4,000名跑者迎著晨曦開跑，共同展現港灣城市的賽道魅力。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          }
-         ]
-        },
-        {
-         "type": "button",
-         "style": "link",
-         "height": "sm",
-         "margin": "sm",
-         "action": {
-          "type": "uri",
-          "label": "🔗 新聞連結",
-          "uri": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HcG5TT3pLS19UbDVkaUhSS0tMcUZxSlNCd1NNaDBib1Y2MGZuQ0pPN3l0TlNkNWtobFRlRzVkYjZNYWNianMtLTAzNnRSUWVROXc3cXd1cFEyT0Q3R3c?oc=5"
-         }
-        }
-       ],
-       "margin": "md"
-      },
-      {
-       "type": "box",
-       "layout": "vertical",
-       "paddingAll": "12px",
-       "cornerRadius": "lg",
-       "backgroundColor": "#F7F9FA",
-       "borderColor": "#E0E0E0",
-       "borderWidth": "1px",
-       "contents": [
-        {
-         "type": "box",
-         "layout": "horizontal",
-         "spacing": "md",
-         "contents": [
-          {
-           "type": "box",
-           "layout": "horizontal",
-           "spacing": "sm",
-           "contents": [
-            {
-             "type": "text",
-             "text": "5",
-             "wrap": true,
-             "size": "sm",
-             "weight": "bold",
-             "color": "#FFFFFF",
-             "flex": 0,
-             "align": "center",
-             "gravity": "center"
-            }
-           ],
-           "backgroundColor": "#C62828",
-           "cornerRadius": "md",
-           "paddingAll": "4px",
-           "width": "26px"
-          },
-          {
-           "type": "text",
-           "text": "TEL Taiwan連三年贊助2026新竹城市馬拉松熱血落幕",
-           "wrap": true,
-           "size": "md",
-           "weight": "bold",
-           "flex": 1
-          }
-         ]
-        },
-        {
-         "type": "text",
-         "text": "UDN｜12/15 15:28",
-         "wrap": true,
-         "size": "xxs",
-         "color": "#888888"
+         "contents": [],
+         "backgroundColor": "#F9D98C",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
         },
         {
          "type": "box",
          "layout": "vertical",
-         "spacing": "xs",
-         "margin": "md",
-         "contents": [
-          {
-           "type": "text",
-           "text": "🎯 為何被挑選",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#C62828"
-          },
-          {
-           "type": "text",
-           "text": "關注在地指標賽事發展與企業持續贊助支持的動態。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          },
-          {
-           "type": "text",
-           "text": "📝 新聞摘要",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#C62828",
-           "margin": "sm"
-          },
-          {
-           "type": "text",
-           "text": "2026新竹城市馬拉松熱血落幕，企業TEL Taiwan連續三年贊助賽事，熱心響應路跑活動。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          }
-         ]
-        },
-        {
-         "type": "button",
-         "style": "link",
-         "height": "sm",
-         "margin": "sm",
-         "action": {
-          "type": "uri",
-          "label": "🔗 新聞連結",
-          "uri": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HcVJsV3R6Nzl5aUVNYk1YQ09RbktnWFM2NGFrZ05WUnIwNnE3Sm5JajV4c1pwb2tsTElGMTRVeDUzdVk3R1V2b0N0VUxJWVdD0gFWQVVfeXFMUDVkX3lPNnFJZG9rbzNHaDFQa3dRS2lUdUtfVHcycHZTWlNmWUZLRE5UTWRjY3BId0tVc3hSdnFLV2N0cjJ3Q2NhdENIeW93VnZBckVhNFE?oc=5"
-         }
-        }
-       ],
-       "margin": "md"
-      },
-      {
-       "type": "box",
-       "layout": "vertical",
-       "paddingAll": "12px",
-       "cornerRadius": "lg",
-       "backgroundColor": "#F7F9FA",
-       "borderColor": "#E0E0E0",
-       "borderWidth": "1px",
-       "contents": [
-        {
-         "type": "box",
-         "layout": "horizontal",
-         "spacing": "md",
-         "contents": [
-          {
-           "type": "box",
-           "layout": "horizontal",
-           "spacing": "sm",
-           "contents": [
-            {
-             "type": "text",
-             "text": "6",
-             "wrap": true,
-             "size": "sm",
-             "weight": "bold",
-             "color": "#FFFFFF",
-             "flex": 0,
-             "align": "center",
-             "gravity": "center"
-            }
-           ],
-           "backgroundColor": "#C62828",
-           "cornerRadius": "md",
-           "paddingAll": "4px",
-           "width": "26px"
-          },
-          {
-           "type": "text",
-           "text": "台中后里「母子鱷魚40週年馬拉松」登場 逾1,500名跑者挑戰山城美景",
-           "wrap": true,
-           "size": "md",
-           "weight": "bold",
-           "flex": 1
-          }
-         ]
-        },
-        {
-         "type": "text",
-         "text": "品傳媒｜12/15 14:06",
-         "wrap": true,
-         "size": "xxs",
-         "color": "#888888"
+         "contents": [],
+         "backgroundColor": "#A9D8E8",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
         },
         {
          "type": "box",
          "layout": "vertical",
-         "spacing": "xs",
-         "margin": "md",
-         "contents": [
-          {
-           "type": "text",
-           "text": "🎯 為何被挑選",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#C62828"
-          },
-          {
-           "type": "text",
-           "text": "知名跑鞋品牌舉辦週年馬拉松，吸引逾1,500名跑者共襄盛舉。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          },
-          {
-           "type": "text",
-           "text": "📝 新聞摘要",
-           "wrap": true,
-           "size": "xs",
-           "weight": "bold",
-           "color": "#C62828",
-           "margin": "sm"
-          },
-          {
-           "type": "text",
-           "text": "台中后里「母子鱷魚40週年馬拉松」正式登場，吸引逾1,500名跑者熱情參與，一同挑戰山城美景。",
-           "wrap": true,
-           "size": "sm",
-           "color": "#333333"
-          }
-         ]
+         "contents": [],
+         "backgroundColor": "#B8E0C2",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
         },
         {
-         "type": "button",
-         "style": "link",
-         "height": "sm",
-         "margin": "sm",
-         "action": {
-          "type": "uri",
-          "label": "🔗 新聞連結",
-          "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzM2xfdXZEeUVlS1Y1NVkyS2dJcUdIcUhweUdEaDNsQTdkYVlnZXowemZQckhuVDlCemRDM0RVS25GTU9VcXN5akUtZGg0dms?oc=5"
-         }
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F6C49B",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F9D98C",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#A9D8E8",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#B8E0C2",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F6C49B",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
+        },
+        {
+         "type": "box",
+         "layout": "vertical",
+         "contents": [],
+         "backgroundColor": "#F7B2B7",
+         "height": "8px",
+         "flex": 1,
+         "cornerRadius": "2px"
         }
-       ],
-       "margin": "md"
+       ]
       }
      ]
+    },
+    "body": {
+     "type": "box",
+     "layout": "vertical",
+     "spacing": "md",
+     "paddingAll": "12px",
+     "backgroundColor": "#FFF8EC",
+     "contents": [
+      {
+       "type": "box",
+       "layout": "vertical",
+       "spacing": "xs",
+       "paddingAll": "10px",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#F6D5D8",
+       "borderWidth": "1px",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "horizontal",
+         "spacing": "sm",
+         "contents": [
+          {
+           "type": "box",
+           "layout": "vertical",
+           "flex": 0,
+           "width": "22px",
+           "height": "22px",
+           "cornerRadius": "11px",
+           "backgroundColor": "#F29CA3",
+           "justifyContent": "center",
+           "contents": [
+            {
+             "type": "text",
+             "text": "1",
+             "wrap": true,
+             "size": "xs",
+             "color": "#FFFFFF",
+             "weight": "bold",
+             "align": "center"
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "台北馬拉松周末登場預計上萬人參與 北捷20日提前1小時營運",
+           "wrap": true,
+           "size": "sm",
+           "color": "#5B4636",
+           "weight": "bold",
+           "maxLines": 2,
+           "flex": 1
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "💡 關乎萬名參賽跑者當天清晨的交通動線與捷運班距資訊。",
+         "wrap": true,
+         "size": "xxs",
+         "color": "#F29CA3",
+         "maxLines": 1
+        },
+        {
+         "type": "text",
+         "text": "2026台北馬拉松全半馬於12月20日在台北市政府廣場舉行，逾2萬人參與、6時30分起跑。北捷主線當天提前至清晨5時起陸續發車，方便選手與民眾搭乘。",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 3
+        },
+        {
+         "type": "box",
+         "layout": "horizontal",
+         "contents": [
+          {
+           "type": "text",
+           "text": "聯合新聞網｜12/15",
+           "wrap": true,
+           "size": "xxs",
+           "color": "#9C8A7A",
+           "flex": 1,
+           "maxLines": 1,
+           "gravity": "center"
+          },
+          {
+           "type": "text",
+           "text": "看新聞 ›",
+           "wrap": true,
+           "size": "xs",
+           "color": "#F29CA3",
+           "weight": "bold",
+           "flex": 0,
+           "align": "end",
+           "gravity": "center"
+          }
+         ]
+        }
+       ],
+       "action": {
+        "type": "uri",
+        "label": "看新聞",
+        "uri": "https://udn.com/news/story/7005/9943064"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "spacing": "xs",
+       "paddingAll": "10px",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#F6D5D8",
+       "borderWidth": "1px",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "horizontal",
+         "spacing": "sm",
+         "contents": [
+          {
+           "type": "box",
+           "layout": "vertical",
+           "flex": 0,
+           "width": "22px",
+           "height": "22px",
+           "cornerRadius": "11px",
+           "backgroundColor": "#F29CA3",
+           "justifyContent": "center",
+           "contents": [
+            {
+             "type": "text",
+             "text": "2",
+             "wrap": true,
+             "size": "xs",
+             "color": "#FFFFFF",
+             "weight": "bold",
+             "align": "center"
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "台北大佳河濱公園3月27日舉辦Global 6K For Water公益路跑 即日起報名至12月31日止",
+           "wrap": true,
+           "size": "sm",
+           "color": "#5B4636",
+           "weight": "bold",
+           "maxLines": 2,
+           "flex": 1
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "💡 提供跑者重要賽事日期與報名起訖期限的最新資訊。",
+         "wrap": true,
+         "size": "xxs",
+         "color": "#F29CA3",
+         "maxLines": 1
+        },
+        {
+         "type": "text",
+         "text": "台北大佳河濱公園於3月27日舉辦Global 6K For Water公益路跑，即日起開放報名至12月31日止。",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 3
+        },
+        {
+         "type": "box",
+         "layout": "horizontal",
+         "contents": [
+          {
+           "type": "text",
+           "text": "LIFE 生活網｜12/16",
+           "wrap": true,
+           "size": "xxs",
+           "color": "#9C8A7A",
+           "flex": 1,
+           "maxLines": 1,
+           "gravity": "center"
+          },
+          {
+           "type": "text",
+           "text": "看新聞 ›",
+           "wrap": true,
+           "size": "xs",
+           "color": "#F29CA3",
+           "weight": "bold",
+           "flex": 0,
+           "align": "end",
+           "gravity": "center"
+          }
+         ]
+        }
+       ],
+       "action": {
+        "type": "uri",
+        "label": "看新聞",
+        "uri": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUDJDR0ZxNzdURVhwN1FWbUo3dEJLeTVZWmlvOF85Q3g5c2stQTlYZUxxcjFmZzBsbC1BZ3piOVlMQ0FXTGxRMEVxa0RBSVpSMkhZRllnVUlwMUluVmx2ejY4Ui1Gb2RpNTlqN2trbEMxaHZ4X1JQRmx2cDdqSDl0M015MkFEMFVxcEREOW9GZWZKbmJwOFZBckpRQjEwZTdDbnVOMGtQRkRSd0dqUm82UEVpWnhQUGZVVjhSOWZDUzJaU1NoYmFaRk5uYzRYQ2cxYm14bzBqalZkeWdUTVlickhkS2hiTmRRNnY1T0kyZw?oc=5"
+       }
+      },
+      {
+       "type": "box",
+       "layout": "vertical",
+       "spacing": "xs",
+       "paddingAll": "10px",
+       "cornerRadius": "14px",
+       "backgroundColor": "#FFFFFF",
+       "borderColor": "#F6D5D8",
+       "borderWidth": "1px",
+       "contents": [
+        {
+         "type": "box",
+         "layout": "horizontal",
+         "spacing": "sm",
+         "contents": [
+          {
+           "type": "box",
+           "layout": "vertical",
+           "flex": 0,
+           "width": "22px",
+           "height": "22px",
+           "cornerRadius": "11px",
+           "backgroundColor": "#F29CA3",
+           "justifyContent": "center",
+           "contents": [
+            {
+             "type": "text",
+             "text": "3",
+             "wrap": true,
+             "size": "xs",
+             "color": "#FFFFFF",
+             "weight": "bold",
+             "align": "center"
+            }
+           ]
+          },
+          {
+           "type": "text",
+           "text": "東京威力科創連3年贊助新竹馬拉松 總裁仲間誠二親自挑戰半馬、逾300名員工響應",
+           "wrap": true,
+           "size": "sm",
+           "color": "#5B4636",
+           "weight": "bold",
+           "maxLines": 2,
+           "flex": 1
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "text": "💡 報導企業贊助新竹馬拉松與高階主管親自參賽之動態。",
+         "wrap": true,
+         "size": "xxs",
+         "color": "#F29CA3",
+         "maxLines": 1
+        },
+        {
+         "type": "text",
+         "text": "東京威力科創連續3年贊助新竹馬拉松，總裁仲間誠二親自挑戰半馬，並有逾300名員工熱情響應參賽。",
+         "wrap": true,
+         "size": "xs",
+         "color": "#5B4636",
+         "maxLines": 3
+        },
+        {
+         "type": "box",
+         "layout": "horizontal",
+         "contents": [
+          {
+           "type": "text",
+           "text": "鏡週刊Mirror Media｜12/15",
+           "wrap": true,
+           "size": "xxs",
+           "color": "#9C8A7A",
+           "flex": 1,
+           "maxLines": 1,
+           "gravity": "center"
+          },
+          {
+           "type": "text",
+           "text": "看新聞 ›",
+           "wrap": true,
+           "size": "xs",
+           "color": "#F29CA3",
+           "weight": "bold",
+           "flex": 0,
+           "align": "end",
+           "gravity": "center"
+          }
+         ]
+        }
+       ],
+       "action": {
+        "type": "uri",
+        "label": "看新聞",
+        "uri": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tdHFkZ2p2QkhDREo3d05vaFMxSjM2R1NURkFfUmFpS05PbHJtb3JsRXhVMkVUVFRaY1VDMkVvUmJjRkQ3b01yTC1FTTlwREJ0bkpwaDZ6T1FHTWEzSGRYVjMyTUQ?oc=5"
+       }
+      }
+     ]
+    },
+    "styles": {
+     "header": {
+      "backgroundColor": "#8CC5A0"
+     },
+     "body": {
+      "backgroundColor": "#FFF8EC"
+     },
+     "footer": {
+      "backgroundColor": "#FFF8EC"
+     }
     },
     "footer": {
      "type": "box",
      "layout": "vertical",
+     "paddingAll": "10px",
+     "backgroundColor": "#FFF8EC",
      "contents": [
       {
        "type": "text",
-       "text": "摘要由 AI 依新聞內容整理，成績與日期請以原文為準",
+       "text": "摘要由 AI 依新聞內容整理，成績與日期請以原文為準 🙏",
        "wrap": true,
        "size": "xxs",
-       "color": "#999999",
+       "color": "#9C8A7A",
        "align": "center"
       }
      ]
@@ -886,5 +1194,5 @@
    }
   ]
  },
- "altText": "🏃 每日路跑資訊 115年12月16日：國內新開放報名 1 場、國外 0 場｜2027中興新村半程馬拉松-興想事成"
+ "altText": "🌸 今日路跑小報 115年12月16日：國內新開放報名 1 場｜2027中興新村半程馬拉松-興想事成"
 }
