@@ -50,25 +50,59 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           DRY_RUN: ${{ inputs.dry_run }}
           FORCE: ${{ inputs.force }}
-        run: python running_bot.py
+        # 執行過程同時存成 preview/log.txt，公司網路看不到 GitHub log 時可改看這個檔案
+        run: |
+          mkdir -p preview
+          set -o pipefail
+          python -u running_bot.py 2>&1 | tee preview/log.txt
 
-      - name: 上傳 Flex 預覽（試跑時）
-        if: always() && inputs.dry_run == true
-        uses: actions/upload-artifact@v5
-        with:
-          name: flex_preview
-          path: flex_preview.json
-          if-no-files-found: ignore
+      - name: 試跑結果存進 repo（preview 資料夾）
+        if: always()
+        env:
+          S1: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          S2: ${{ secrets.LINE_TO }}
+          S3: ${{ secrets.GEMINI_API_KEY }}
+          S4: ${{ secrets.GROQ_API_KEY }}
+          S5: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          # repo 是公開的：保險起見，把 log 裡任何金鑰字串遮成 ***
+          python - <<'PY'
+          import os, pathlib
+          p = pathlib.Path("preview/log.txt")
+          if p.exists():
+              t = p.read_text(encoding="utf-8", errors="replace")
+              for k in ("S1", "S2", "S3", "S4", "S5"):
+                  v = os.getenv(k, "").strip()
+                  if len(v) >= 6:
+                      t = t.replace(v, "***")
+              p.write_text(t, encoding="utf-8")
+          PY
+          [ -f flex_preview.json ] && mv flex_preview.json preview/flex_preview.json || true
+          {
+            echo "# 最近一次執行結果"
+            echo ""
+            echo "- 時間：$(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')（臺灣時間）"
+            echo "- 模式：${{ inputs.dry_run == true && '試跑 dry_run（未推播）' || '正式執行' }}"
+            echo "- 結果：${{ job.status == 'success' && '✅ 成功' || '❌ 失敗，請看 log.txt 最後幾行' }}"
+            echo ""
+            echo "完整過程見 [log.txt](log.txt)；試跑時的 LINE 卡片內容見 [flex_preview.json](flex_preview.json)，"
+            echo "可複製貼到 LINE Flex Message Simulator 預覽。"
+          } > preview/README.md
+          cat preview/README.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: 回存推播紀錄（避免隔天重複）
-        if: success() && inputs.dry_run != true
+      - name: 回存推播紀錄與執行結果
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add history.json
+          git add preview
+          if [ "${{ job.status }}" = "success" ] && [ "${{ inputs.dry_run }}" != "true" ]; then
+            git add history.json
+          fi
           if git diff --cached --quiet; then
-            echo "history.json 沒有變更"
+            echo "沒有變更"
           else
-            git commit -m "更新推播紀錄 $(TZ=Asia/Taipei date +%F)"
+            git commit -m "執行結果 $(TZ=Asia/Taipei date '+%F %H:%M')"
+            git pull --rebase -q || true
             git push
           fi
