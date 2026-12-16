@@ -1,18 +1,28 @@
 [運動筆記] 解析到 167 場賽事
 [運動筆記] 第一次執行：已記錄 167 場既有賽事，之後只推新上架的
 [Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
-[RSS 失敗] google https://news.google.com/rss/search?q=marathon+registration+opens+when%3A2d&hl=en-US&gl=US&… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=marathon+registration+opens+when%3A2d&hl=en-US&gl=US&ceid=US:en
-[RSS 失敗] google https://news.google.com/rss/search?q=Gold+Coast+Marathon+entries+when%3A2d&hl=en-US&gl=US&… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Gold+Coast+Marathon+entries+when%3A2d&hl=en-US&gl=US&ceid=US:en
-[國外] 候選 60 則（其中報名／抽籤類 11 則）
+[國外] 候選 60 則（其中報名／抽籤類 13 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini / gemini-flash-lite-latest
 [LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；15 秒後重試
-[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
-[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；60 秒後重試
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；60 秒後重試
 [LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
 [LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
 [LLM] gemini/gemini-flash-lite-latest 第 1 次失敗：HTTP 503 {
@@ -20,71 +30,16 @@
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
 [LLM] gemini / gemini-flash-lite-latest
-[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
-[RSS 失敗] google https://news.google.com/rss/search?q=%E8%B7%91%E8%80%85+%E8%A8%93%E7%B7%B4+when%3A2d&hl=zh… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E8%B7%91%E8%80%85+%E8%A8%93%E7%B7%B4+when%3A2d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant
-[國內] 候選 60 則
-[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；15 秒後重試
-[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
-[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
-[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
-[封面] 插圖庫沒有可用的圖，使用預設封面
-[Flex] 20,431 bytes
-
-===== 國內新開放報名（1 場，顯示 1）=====
-・[已開放報名] 2027中興新村半程馬拉松-興想事成｜116/05/23（日）｜南投縣｜21K/10K/5K/3K｜報名 12/15 11:00 ～ 03/31 23:59
-  https://running.biji.co/index.php?q=competition&act=info&cid=13208&subtitle=2027%E4%B8%AD%E8%88%88%E6%96%B0%E6%9D%91%E5%8D%8A%E7%A8%8B%E9%A6%AC%E6%8B%89%E6%9D%BE-%E8%88%88%E6%83%B3%E4%BA%8B%E6%88%90
-
-===== 國外新開放報名（0 場）=====
-
-===== 新聞 國外 3／國內 3 =====
-・2027年瓦倫西亞馬拉松抽籤開跑：關鍵日期、中籤率與費用（Marathon Journal）
-  https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TmdVazBwZWhEYmxqVElpdWwxckxYLWpFQjkyM3BySG42RUdqc1VuMUNxMUdFakpyYXpLUEFrQXl1SkFzaXl0cUduRjFaOTNfbzRNeFFBcE83TWcyWFFaVW5HZnk5WmhNOFE?oc=5
-・UTMB蒙布朗公布2027年重大變革，TDS賽道反向並擴大終點範圍（Sportzhub）
-  https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1BreFFwMDNtRGItUS1YUThLbGtJSFJXVDQ5SktCajgzSERxLXdQOExfZnpsZHdqdWsySnZkQ0VyNGhsWUt6b3E0MlAxWjQ3cEFxNC1hTzRiTEMwYWJrUVVYRldlWlNJeTA2MnE0UkVLMy1odXhDeVZ0ZmJMSU5HR1FPdVdGREQ1NEZ1R2xwWkttRFcyOV9NUjNITVhLOFd6WU9nbVo4bjdOcGVHcXRTbzhQaG8wVmFIUk9BMXBPdXR2a2ROTDNyUG1RbzJmMHZjZEswVA?oc=5
-・巴黎聖日耳曼將「We Run」賽事系列帶到亞洲，首屆新加坡站2027年濱海灣登場（SportPlus.sg）
-  https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa29KM3VrSWFENlRlNTdkVUdObTFXRDhlRV9vdlktTTVGU2VOU3MtSFZaRFJMei0xRlBZZVRLLWxvLUp1anVJSC1GU05GQUJHcFhMNThyNFlqM3p1MVljc2RSSjN4bzI4dFRLU19IYldfcnNnVlBKSklBaHlXOVhQdWd2M2VzYjREVWp1ZVNnRjZrOU5sVmlpRl8xMGVzMEhrdU5QZU1oV0VqQk1BaFV1MWVKWmkwdmJxQWtZRnIyOTVDNFlsYnRvQ0M5TzdlMTV2WDF4eXVwOA?oc=5
-・台北馬拉松周末登場預計上萬人參與 北捷20日提前1小時營運（聯合新聞網）
-  https://udn.com/news/story/7005/9943064
-・台北大佳河濱公園3月27日舉辦Global 6K For Water公益路跑 即日起報名至12月31日止（LIFE 生活網）
-  https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUDJDR0ZxNzdURVhwN1FWbUo3dEJLeTVZWmlvOF85Q3g5c2stQTlYZUxxcjFmZzBsbC1BZ3piOVlMQ0FXTGxRMEVxa0RBSVpSMkhZRllnVUlwMUluVmx2ejY4Ui1Gb2RpNTlqN2trbEMxaHZ4X1JQRmx2cDdqSDl0M015MkFEMFVxcEREOW9GZWZKbmJwOFZBckpRQjEwZTdDbnVOMGtQRkRSd0dqUm82UEVpWnhQUGZVVjhSOWZDUzJaU1NoYmFaRk5uYzRYQ2cxYm14bzBqalZkeWdUTVlickhkS2hiTmRRNnY1T0kyZw?oc=5
-・東京威力科創連3年贊助新竹馬拉松 總裁仲間誠二親自挑戰半馬、逾300名員工響應（鏡週刊Mirror Media）
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tdHFkZ2p2QkhDREo3d05vaFMxSjM2R1NURkFfUmFpS05PbHJtb3JsRXhVMkVUVFRaY1VDMkVvUmJjRkQ3b01yTC1FTTlwREJ0bkpwaDZ6T1FHTWEzSGRYVjMyTUQ?oc=5
-
-[DRY RUN] 未推播、未寫入歷史；Flex JSON 已存成 flex_preview.json
+Traceback (most recent call last):
+  File "/home/runner/work/Daily_Running_Info_bot/Daily_Running_Info_bot/running_bot.py", line 342, in <module>
+    main()
+  File "/home/runner/work/Daily_Running_Info_bot/Daily_Running_Info_bot/running_bot.py", line 306, in main
+    nf = news.select_region("foreign", news.collect("foreign", nh))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Daily_Running_Info_bot/Daily_Running_Info_bot/news.py", line 283, in select_region
+    items = llm_write(region_key, items)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Daily_Running_Info_bot/Daily_Running_Info_bot/news.py", line 254, in llm_write
+    for d in data.get("items", []):
+             ^^^^^^^^
+AttributeError: 'list' object has no attribute 'get'
