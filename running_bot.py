@@ -27,6 +27,8 @@ from pathlib import Path
 import requests
 
 import config as C
+import flex_style as FS
+import hero as HERO
 import news
 import source_ahotu as AH
 import source_biji as BJ
@@ -191,11 +193,12 @@ def bubble_news(foreign, domestic):
 def bubble_none(dom_ok, races_ok):
     """國內外都沒有新報名資訊時，用一頁簡短告知取代兩頁空白。"""
     today = news.roc_date(datetime.now(TW))
+    scope = "國內外" if getattr(C, "INCLUDE_FOREIGN_RACES", True) else "國內"
     body = [_t("今日無最新路跑資訊", size="lg", weight="bold", align="center", color="#555555"),
-            _t("國內外都沒有新開放報名的賽事", size="sm", align="center", color="#999999")]
+            _t(f"{scope}都沒有新開放報名的賽事", size="sm", align="center", color="#999999")]
     if not dom_ok:
         body.append(_t("（運動筆記今日讀取失敗）", size="xxs", align="center", color="#C62828"))
-    if not races_ok:
+    if not races_ok and getattr(C, "INCLUDE_FOREIGN_RACES", True):
         body.append(_t("（Ahotu 今日讀取失敗）", size="xxs", align="center", color="#C62828"))
     return {"type": "bubble", "size": "kilo",
             "header": header("🏃 路跑報名資訊", today, C.COLOR_HEADER),
@@ -206,25 +209,32 @@ def bubble_none(dom_ok, races_ok):
                  "action": {"type": "uri", "label": "運動筆記全部賽事", "uri": C.BIJI_LIST_URL}}]}}
 
 
-def build_message(dom, dom_total, dom_ok, races, races_ok, nf, nd):
-    if not dom and not races:
-        bubbles = [bubble_none(dom_ok, races_ok)]
-    else:
-        bubbles = [bubble_domestic(dom, dom_total, dom_ok), bubble_foreign(races, races_ok)]
-    if C.INCLUDE_NEWS and (nf or nd):
-        bubbles.append(bubble_news(nf, nd))
-    msg = {"type": "flex", "contents": {"type": "carousel", "contents": bubbles}}
+def build_message(dom, dom_total, dom_ok, races, races_ok, nf, nd, hero_url=None):
+    """日系風格輪播：封面＋國內報名 →（國外報名）→ 新聞（每頁上國外、下國內）。"""
+    foreign_on = getattr(C, "INCLUDE_FOREIGN_RACES", True)
+
+    def assemble(dom_list):
+        bubbles = [FS.bubble_cover(dom_list, dom_total, dom_ok, C.BIJI_LIST_URL, hero_url)]
+        if foreign_on:
+            bubbles.append(FS.bubble_foreign_races(races, races_ok))
+        if C.INCLUDE_NEWS:
+            bubbles += FS.bubbles_news(nf, nd)
+        return {"type": "flex", "contents": {"type": "carousel", "contents": bubbles[:12]}}
+
+    msg = assemble(dom)
     # LINE 單則訊息上限約 50KB；超過就減少國內列數
     while len(json.dumps(msg, ensure_ascii=False).encode()) > 45000 and dom:
         dom = dom[:-1]
-        msg["contents"]["contents"][0] = bubble_domestic(dom, dom_total, dom_ok)
+        msg = assemble(dom)
+
     today = news.roc_date(datetime.now(TW))
-    if not dom and not races:
-        alt = f"{C.BOT_TITLE} {today}：今日無最新路跑資訊" + ("，附路跑新聞" if (nf or nd) else "")
-    else:
-        alt = f"{C.BOT_TITLE} {today}：國內新開放報名 {dom_total} 場、國外 {len(races)} 場"
-    if dom:
+    if dom_total:
+        alt = f"{C.BOT_TITLE} {today}：國內新開放報名 {dom_total} 場"
         alt += "｜" + "、".join(e["name"] for e in dom[:3])
+    else:
+        alt = f"{C.BOT_TITLE} {today}：今日無新開放報名" + ("，附路跑新聞" if (nf or nd) else "")
+    if foreign_on and races:
+        alt += f"｜國外 {len(races)} 場"
     msg["altText"] = alt[:390]
     return msg, dom
 
@@ -280,10 +290,14 @@ def main():
         events, dom_ok = [], False
     dom, dom_total = BJ.pick_new_registrations(events, history) if dom_ok else ([], 0)
 
-    # B. 國外報名
-    cands, races_ok = AH.fetch_candidates(history)
-    print(f"[Ahotu] 候選 {len(cands)} 場")
-    races = select_foreign_races(cands)
+    # B. 國外報名（config.INCLUDE_FOREIGN_RACES = False 時略過）
+    races, races_ok = [], True
+    if getattr(C, "INCLUDE_FOREIGN_RACES", True):
+        cands, races_ok = AH.fetch_candidates(history)
+        print(f"[Ahotu] 候選 {len(cands)} 場")
+        races = select_foreign_races(cands)
+    else:
+        print("[Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現")
 
     # C. 新聞
     nf, nd = [], []
@@ -292,7 +306,8 @@ def main():
         nf = news.select_region("foreign", news.collect("foreign", nh))
         nd = news.select_region("domestic", news.collect("domestic", nh))
 
-    msg, dom_shown = build_message(dom, dom_total, dom_ok, races, races_ok, nf, nd)
+    hero_url, hero_name = HERO.pick(history, today)
+    msg, dom_shown = build_message(dom, dom_total, dom_ok, races, races_ok, nf, nd, hero_url)
     print(f"[Flex] {len(json.dumps(msg, ensure_ascii=False).encode()):,} bytes")
 
     print(f"\n===== 國內新開放報名（{dom_total} 場，顯示 {len(dom_shown)}）=====")
@@ -314,6 +329,7 @@ def main():
 
     push_line(msg)
     history["last_push_date"] = today
+    HERO.mark_used(history, hero_name, today)
     BJ.mark_pushed(history, dom_shown)
     AH.mark_pushed(history, races)
     for it in nf + nd:

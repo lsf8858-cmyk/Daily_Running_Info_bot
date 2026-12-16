@@ -37,6 +37,10 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: 整理插圖庫（assets/pool → assets/ready）
+        continue-on-error: true
+        run: python tools/prepare_pool.py
+
       - name: 執行路跑機器人
         env:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
@@ -96,6 +100,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add preview
+          git add assets/ready 2>/dev/null || true
           if [ "${{ job.status }}" = "success" ] && [ "${{ inputs.dry_run }}" != "true" ]; then
             git add history.json
           fi

@@ -150,8 +150,14 @@ def collect(region_key, history):
                 pool.append(it)
 
     pool.sort(key=lambda x: x["time"] or datetime(1970, 1, 1, tzinfo=timezone.utc), reverse=True)
+    # 國外區：標題像「開放報名／抽籤」的排到最前面，避免被候選數上限截掉
+    reg_kw = [w.lower() for w in getattr(C, "FOREIGN_REG_KEYWORDS", [])] if region_key == "foreign" else []
+    for it in pool:
+        it["is_reg"] = bool(reg_kw) and any(w in it["title"].lower() for w in reg_kw)
+    pool.sort(key=lambda x: not x["is_reg"])  # 穩定排序：同類仍依時間新到舊
     pool = pool[:C.MAX_CANDIDATES_PER_REGION]
-    print(f"[{cfg['name']}] 候選 {len(pool)} 則")
+    n_reg = sum(1 for x in pool if x["is_reg"])
+    print(f"[{cfg['name']}] 候選 {len(pool)} 則" + (f"（其中報名／抽籤類 {n_reg} 則）" if reg_kw else ""))
     return pool
 
 
@@ -186,8 +192,9 @@ def llm_pick(region_key, cands):
     lines = []
     for i, c in enumerate(cands):
         t = c["time"].astimezone(TW).strftime("%m/%d %H:%M") if c["time"] else "時間不明"
-        lines.append(f"[{i}] {c['title']}｜{c['source']}｜{t}｜{c['desc'][:120]}")
-    prompt = f"""以下是{cfg['name']}路跑相關新聞候選（編號｜標題｜來源｜時間｜摘要片段）：
+        tag = "★報名/抽籤 " if c.get("is_reg") else ""
+        lines.append(f"[{i}] {tag}{c['title']}｜{c['source']}｜{t}｜{c['desc'][:120]}")
+    prompt = f"""以下是{cfg['name']}路跑相關新聞候選（編號｜標題｜來源｜時間｜摘要片段；★ 表示標題含報名／抽籤字詞，僅供參考，仍須確認內容）：
 
 {chr(10).join(lines)}
 
@@ -239,6 +246,7 @@ def llm_write(region_key, items):
 - summary：新聞摘要，80 字以內，包含人、事、時、地與關鍵數字（成績、日期、名額等）；
   內容只能取自上方資料，若只有標題就只根據標題簡述，不得補寫資料中沒有的細節。
 - 成績用「2:05:30」格式；距離用公里。
+- 若是賽事開放報名或抽籤的新聞，summary 要寫出賽事日期、報名或抽籤的起訖日期與報名方式（資料中有才寫）。
 
 輸出 JSON：{{"items":[{{"idx":編號,"title_zh":"…","reason":"…","summary":"…"}}]}}"""
     data = ask_json(SYSTEM, prompt)
