@@ -25,7 +25,7 @@
       },
       {
        "type": "text",
-       "text": "115年12月16日（三）｜國內新開放報名 1 場",
+       "text": "115年12月16日（三）｜國內新開放報名 0 場",
        "wrap": true,
        "size": "xxs",
        "color": "#FFFFFFE6"
@@ -157,80 +157,19 @@
       {
        "type": "box",
        "layout": "vertical",
-       "spacing": "xs",
-       "paddingAll": "10px",
+       "paddingAll": "14px",
        "cornerRadius": "14px",
        "backgroundColor": "#FFFFFF",
-       "borderColor": "#F6D5D8",
+       "borderColor": "#EFE3D3",
        "borderWidth": "1px",
-       "action": {
-        "type": "uri",
-        "label": "報名頁",
-        "uri": "https://running.biji.co/index.php?q=competition&act=info&cid=13208&subtitle=2027%E4%B8%AD%E8%88%88%E6%96%B0%E6%9D%91%E5%8D%8A%E7%A8%8B%E9%A6%AC%E6%8B%89%E6%9D%BE-%E8%88%88%E6%83%B3%E4%BA%8B%E6%88%90"
-       },
        "contents": [
         {
-         "type": "box",
-         "layout": "horizontal",
-         "spacing": "sm",
-         "contents": [
-          {
-           "type": "box",
-           "layout": "baseline",
-           "flex": 0,
-           "backgroundColor": "#F29CA3",
-           "cornerRadius": "10px",
-           "paddingStart": "8px",
-           "paddingEnd": "8px",
-           "paddingTop": "2px",
-           "paddingBottom": "2px",
-           "contents": [
-            {
-             "type": "text",
-             "text": "已開放報名",
-             "wrap": true,
-             "size": "xxs",
-             "color": "#FFFFFF",
-             "weight": "bold",
-             "flex": 0
-            }
-           ]
-          },
-          {
-           "type": "filler"
-          }
-         ]
-        },
-        {
          "type": "text",
-         "text": "2027中興新村半程馬拉松-興想事成",
+         "text": "今天沒有新開放報名的賽事喔～\n滑過去看看路跑新聞吧 ➜",
          "wrap": true,
          "size": "sm",
-         "color": "#5B4636",
-         "weight": "bold",
-         "maxLines": 2
-        },
-        {
-         "type": "text",
-         "text": "📅 5/23（日）　📍 南投縣",
-         "wrap": true,
-         "size": "xs",
-         "color": "#5B4636"
-        },
-        {
-         "type": "text",
-         "text": "🏃 21K / 10K / 5K / 3K",
-         "wrap": true,
-         "size": "xs",
-         "color": "#5B4636",
-         "maxLines": 1
-        },
-        {
-         "type": "text",
-         "text": "📝 報名 12/15 11:00 ～ 03/31 23:59",
-         "wrap": true,
-         "size": "xxs",
-         "color": "#9C8A7A"
+         "color": "#9C8A7A",
+         "align": "center"
         }
        ]
       }
@@ -249,7 +188,7 @@
     },
     "hero": {
      "type": "image",
-     "url": "https://raw.githubusercontent.com/lsf8858-cmyk/Daily_Running_Info_bot/main/assets/hero.jpg",
+     "url": "https://raw.githubusercontent.com/lsf8858-cmyk/Daily_Running_Info_bot/main/assets/ready/005_%E5%A4%9C%E8%B7%91%E5%9F%8E%E5%B8%82.jpg",
      "size": "full",
      "aspectRatio": "20:13",
      "aspectMode": "cover"
@@ -455,7 +394,7 @@
           },
           {
            "type": "text",
-           "text": "2027年瓦倫西亞馬拉松抽籤開跑：關鍵日期、中籤率與費用",
+           "text": "2027年利物浦半程馬拉松創紀錄湧入17,000人報名完售",
            "wrap": true,
            "size": "sm",
            "color": "#5B4636",
@@ -467,7 +406,7 @@
         },
         {
          "type": "text",
-         "text": "💡 熱門賽事抽籤資訊，適合計畫海外參賽的跑者關注。",
+         "text": "💡 熱門賽事創下完售紀錄，反映海外半馬的高人氣。",
          "wrap": true,
          "size": "xxs",
          "color": "#7EB8DA",
@@ -475,7 +414,7 @@
         },
         {
          "type": "text",
-         "text": "馬拉松雜誌報導瓦倫西亞馬拉松 2027 年抽籤開放，公布關鍵日期、中籤率與費用等資訊。",
+         "text": "利物浦半馬2027開放報名即創紀錄售罄，共計有17,000筆報名。",
          "wrap": true,
          "size": "xs",
          "color": "#5B4636",
@@ -487,7 +426,7 @@
          "contents": [
           {
            "type": "text",
-           "text": "Marathon Journal｜12/16",
+           "text": "Explore Liverpool｜12/16",
            "wrap": true,
            "size": "xxs",
            "color": "#9C8A7A",
@@ -512,7 +451,7 @@
        "action": {
         "type": "uri",
         "label": "看新聞",
-        "uri": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TmdVazBwZWhEYmxqVElpdWwxckxYLWpFQjkyM3BySG42RUdqc1VuMUNxMUdFakpyYXpLUEFrQXl1SkFzaXl0cUduRjFaOTNfbzRNeFFBcE83TWcyWFFaVW5HZnk5WmhNOFE?oc=5"
+        "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGFraDk3MGhMRE9XZXhzNk03WGdBTUNvM0JSUkpDRVd5cW5Wc19PR1kxZTBfeUEzSXBhTENnczJ3dEc0dXVLdlJlbXZSQXU1VVUxUWprS3VkdV9JUF9peWV4M0h0QXhUOE0xdmhuUnlwbnJyNFhVNkFrRU1RdktrV3dQSmVUZVRiVXdoM1BYSmc4WFNfRktQR3J5VQ?oc=5"
        }
       },
       {
@@ -553,7 +492,7 @@
           },
           {
            "type": "text",
-           "text": "UTMB蒙布朗公布2027年重大變革，TDS賽道反向並擴大終點範圍",
+           "text": "巴黎聖日耳曼We Run系列賽首度進軍亞洲，2027年於新加坡濱海灣登場",
            "wrap": true,
            "size": "sm",
            "color": "#5B4636",
@@ -565,7 +504,7 @@
         },
         {
          "type": "text",
-         "text": "💡 知名越野賽事重大調整，牽動參賽規劃與賽道體驗。",
+         "text": "💡 知名足球俱樂部路跑系列首度移師亞洲，備受關注。",
          "wrap": true,
          "size": "xxs",
          "color": "#7EB8DA",
@@ -573,7 +512,7 @@
         },
         {
          "type": "text",
-         "text": "UTMB 蒙布朗宣布 2027 年重大賽事調整，其中 TDS 賽道反向並擴大各項賽事終點範圍。",
+         "text": "巴黎聖日耳曼將We Run賽事系列帶到亞洲，首屆We Run Singapore 2027將在濱海灣舉辦。",
          "wrap": true,
          "size": "xs",
          "color": "#5B4636",
@@ -585,7 +524,7 @@
          "contents": [
           {
            "type": "text",
-           "text": "Sportzhub｜12/16",
+           "text": "SportPlus.sg｜12/16",
            "wrap": true,
            "size": "xxs",
            "color": "#9C8A7A",
@@ -610,7 +549,7 @@
        "action": {
         "type": "uri",
         "label": "看新聞",
-        "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1BreFFwMDNtRGItUS1YUThLbGtJSFJXVDQ5SktCajgzSERxLXdQOExfZnpsZHdqdWsySnZkQ0VyNGhsWUt6b3E0MlAxWjQ3cEFxNC1hTzRiTEMwYWJrUVVYRldlWlNJeTA2MnE0UkVLMy1odXhDeVZ0ZmJMSU5HR1FPdVdGREQ1NEZ1R2xwWkttRFcyOV9NUjNITVhLOFd6WU9nbVo4bjdOcGVHcXRTbzhQaG8wVmFIUk9BMXBPdXR2a2ROTDNyUG1RbzJmMHZjZEswVA?oc=5"
+        "uri": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa29KM3VrSWFENlRlNTdkVUdObTFXRDhlRV9vdlktTTVGU2VOU3MtSFZaRFJMei0xRlBZZVRLLWxvLUp1anVJSC1GU05GQUJHcFhMNThyNFlqM3p1MVljc2RSSjN4bzI4dFRLU19IYldfcnNnVlBKSklBaHlXOVhQdWd2M2VzYjREVWp1ZVNnRjZrOU5sVmlpRl8xMGVzMEhrdU5QZU1oV0VqQk1BaFV1MWVKWmkwdmJxQWtZRnIyOTVDNFlsYnRvQ0M5TzdlMTV2WDF4eXVwOA?oc=5"
        }
       },
       {
@@ -651,7 +590,7 @@
           },
           {
            "type": "text",
-           "text": "巴黎聖日耳曼將「We Run」賽事系列帶到亞洲，首屆新加坡站2027年濱海灣登場",
+           "text": "UTMB宣佈將霞慕尼賽事天數從七天縮減為四天",
            "wrap": true,
            "size": "sm",
            "color": "#5B4636",
@@ -663,7 +602,7 @@
         },
         {
          "type": "text",
-         "text": "💡 知名球團舉辦亞洲首場路跑賽事，提供跑者新的海外參賽選擇。",
+         "text": "💡 越野跑指標賽事賽程重大縮減，影響參賽規劃。",
          "wrap": true,
          "size": "xxs",
          "color": "#7EB8DA",
@@ -671,7 +610,7 @@
         },
         {
          "type": "text",
-         "text": "巴黎聖日耳曼將「We Run」賽事系列帶到亞洲，於 2027 年在濱海灣舉辦首屆新加坡站。",
+         "text": "UTMB宣佈將其在霞慕尼的賽事天數從原本的七天縮減為四天。",
          "wrap": true,
          "size": "xs",
          "color": "#5B4636",
@@ -683,7 +622,7 @@
          "contents": [
           {
            "type": "text",
-           "text": "SportPlus.sg｜12/16",
+           "text": "Marathon Handbook｜12/16",
            "wrap": true,
            "size": "xxs",
            "color": "#9C8A7A",
@@ -708,7 +647,7 @@
        "action": {
         "type": "uri",
         "label": "看新聞",
-        "uri": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa29KM3VrSWFENlRlNTdkVUdObTFXRDhlRV9vdlktTTVGU2VOU3MtSFZaRFJMei0xRlBZZVRLLWxvLUp1anVJSC1GU05GQUJHcFhMNThyNFlqM3p1MVljc2RSSjN4bzI4dFRLU19IYldfcnNnVlBKSklBaHlXOVhQdWd2M2VzYjREVWp1ZVNnRjZrOU5sVmlpRl8xMGVzMEhrdU5QZU1oV0VqQk1BaFV1MWVKWmkwdmJxQWtZRnIyOTVDNFlsYnRvQ0M5TzdlMTV2WDF4eXVwOA?oc=5"
+        "uri": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41cndoUWdVZFFTa1l4NHNmMF85WnpUakJMSDlRZS02T05GUUprNkY1X2p1OEl5QmNEMm5TS0hhcWh6ZENvZDAwd045NG1GanFVZmctQXpWTmtGMzZwWGhDY3BLdTZ4eGRS?oc=5"
        }
       }
      ]
@@ -906,7 +845,7 @@
           },
           {
            "type": "text",
-           "text": "台北馬拉松周末登場預計上萬人參與 北捷20日提前1小時營運",
+           "text": "2026臺北馬拉松-耶誕歡樂早餐跑BREAKFAST RUN 週六登場 相關交通管制措施 請用路人提前改道行駛",
            "wrap": true,
            "size": "sm",
            "color": "#5B4636",
@@ -918,7 +857,7 @@
         },
         {
          "type": "text",
-         "text": "💡 關乎萬名參賽跑者當天清晨的交通動線與捷運班距資訊。",
+         "text": "💡 臺北馬拉松週六早餐跑登場，掌握交通管制以利順利參賽與移動。",
          "wrap": true,
          "size": "xxs",
          "color": "#F29CA3",
@@ -926,7 +865,7 @@
         },
         {
          "type": "text",
-         "text": "2026台北馬拉松全半馬於12月20日在台北市政府廣場舉行，逾2萬人參與、6時30分起跑。北捷主線當天提前至清晨5時起陸續發車，方便選手與民眾搭乘。",
+         "text": "2026臺北馬拉松耶誕歡樂早餐跑於週六登場，活動相關交通管制措施請用路人提前改道行駛。",
          "wrap": true,
          "size": "xs",
          "color": "#5B4636",
@@ -938,7 +877,7 @@
          "contents": [
           {
            "type": "text",
-           "text": "聯合新聞網｜12/15",
+           "text": "Yahoo新聞｜12/16",
            "wrap": true,
            "size": "xxs",
            "color": "#9C8A7A",
@@ -963,7 +902,7 @@
        "action": {
         "type": "uri",
         "label": "看新聞",
-        "uri": "https://udn.com/news/story/7005/9943064"
+        "uri": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOeEg3Rmp1aXJRX3J6MFVpM3pmbUx2WUdoOU1XX0sxdVFEcGJJMGNFQVAyWGRSal9fM0NfeUVtblY0dUd6aHROeFA0bjlVT1l1VGRvN1FwRW5lblpESHFFZ2pxNmNXMWh1Nkp3RWVyZERyQVpBTjhocVBwWXcxTXd1ekluZElXbzlfTzBOT29tb3ZjSGFKcXY1ZFhTTUJLTVZwUDRpVDF4eG9ncFg1cEw5OHRnbzAwYWxlYXBfOE5WbzF5SjdVSDRwWUhWYl9mNUd3Y0JOS0pEazlMdlZCSGlBRXZ3TlNwbUF3bGg3MkhMZTA5ci1Rb3JtMTQ2UzFsWVVwTHpkcEhsMVNUaEVLM09Bczc5ZU1qQlVOMkg2Z3ZndEhIalpWblhSVjEzaFg3Q2hwc0lhLVJlMm9YVVhMeFQtMVpNdEkwVGJmcVZxOVFJQ2p6NWwwdlVHak52VU1EblVURFhuSVlFaktnZjRBWU16V1EwT18tc1hTM0t4QW94OHRtSXBraDgxS2pQUGNxZw?oc=5"
        }
       },
       {
@@ -1004,7 +943,7 @@
           },
           {
            "type": "text",
-           "text": "台北大佳河濱公園3月27日舉辦Global 6K For Water公益路跑 即日起報名至12月31日止",
+           "text": "Global 6K 台北公益路跑負重組額滿，一般體驗組700元、最晚12月31日截止報名",
            "wrap": true,
            "size": "sm",
            "color": "#5B4636",
@@ -1016,7 +955,7 @@
         },
         {
          "type": "text",
-         "text": "💡 提供跑者重要賽事日期與報名起訖期限的最新資訊。",
+         "text": "💡 掌握台北公益路跑最新報名動態與截止日期。",
          "wrap": true,
          "size": "xxs",
          "color": "#F29CA3",
@@ -1024,7 +963,7 @@
         },
         {
          "type": "text",
-         "text": "台北大佳河濱公園於3月27日舉辦Global 6K For Water公益路跑，即日起開放報名至12月31日止。",
+         "text": "Global 6K 台北公益路跑負重組已額滿，一般體驗組報名費700元，最晚於12月31日截止報名。",
          "wrap": true,
          "size": "xs",
          "color": "#5B4636",
@@ -1036,7 +975,7 @@
          "contents": [
           {
            "type": "text",
-           "text": "LIFE 生活網｜12/16",
+           "text": "moonvoke.com｜12/16",
            "wrap": true,
            "size": "xxs",
            "color": "#9C8A7A",
@@ -1061,7 +1000,7 @@
        "action": {
         "type": "uri",
         "label": "看新聞",
-        "uri": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUDJDR0ZxNzdURVhwN1FWbUo3dEJLeTVZWmlvOF85Q3g5c2stQTlYZUxxcjFmZzBsbC1BZ3piOVlMQ0FXTGxRMEVxa0RBSVpSMkhZRllnVUlwMUluVmx2ejY4Ui1Gb2RpNTlqN2trbEMxaHZ4X1JQRmx2cDdqSDl0M015MkFEMFVxcEREOW9GZWZKbmJwOFZBckpRQjEwZTdDbnVOMGtQRkRSd0dqUm82UEVpWnhQUGZVVjhSOWZDUzJaU1NoYmFaRk5uYzRYQ2cxYm14bzBqalZkeWdUTVlickhkS2hiTmRRNnY1T0kyZw?oc=5"
+        "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMjJIZUZYdlUzRlJWcnFSRjJ1UDRCRTlsTW5XLUo5WUwxMGNOYVEyRGEtcDBqZ3RyRk9hRmNGVUpDRW9VNXp6U0liNlkybFNSUTZGaVU3TmtjeUd3VjBfRUpEUDVoNHNscjJN?oc=5"
        }
       },
       {
@@ -1102,7 +1041,7 @@
           },
           {
            "type": "text",
-           "text": "東京威力科創連3年贊助新竹馬拉松 總裁仲間誠二親自挑戰半馬、逾300名員工響應",
+           "text": "台北馬拉松週日登場！北捷提前至清晨5點發車 2支線維持原時間",
            "wrap": true,
            "size": "sm",
            "color": "#5B4636",
@@ -1114,7 +1053,7 @@
         },
         {
          "type": "text",
-         "text": "💡 報導企業贊助新竹馬拉松與高階主管親自參賽之動態。",
+         "text": "💡 臺北馬拉松週日登場，北捷提前發車方便選手搭乘。",
          "wrap": true,
          "size": "xxs",
          "color": "#F29CA3",
@@ -1122,7 +1061,7 @@
         },
         {
          "type": "text",
-         "text": "東京威力科創連續3年贊助新竹馬拉松，總裁仲間誠二親自挑戰半馬，並有逾300名員工熱情響應參賽。",
+         "text": "2026臺北馬拉松於12月20日在臺北市政府廣場登場，北捷各主線配合提前至清晨5時起發車，新北投與小碧潭支線維持上午6時營運。",
          "wrap": true,
          "size": "xs",
          "color": "#5B4636",
@@ -1134,7 +1073,7 @@
          "contents": [
           {
            "type": "text",
-           "text": "鏡週刊Mirror Media｜12/15",
+           "text": "Yahoo奇摩新聞｜12/16",
            "wrap": true,
            "size": "xxs",
            "color": "#9C8A7A",
@@ -1159,7 +1098,7 @@
        "action": {
         "type": "uri",
         "label": "看新聞",
-        "uri": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tdHFkZ2p2QkhDREo3d05vaFMxSjM2R1NURkFfUmFpS05PbHJtb3JsRXhVMkVUVFRaY1VDMkVvUmJjRkQ3b01yTC1FTTlwREJ0bkpwaDZ6T1FHTWEzSGRYVjMyTUQ?oc=5"
+        "uri": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%80%B1%E6%97%A5%E7%99%BB%E5%A0%B4-%E5%8C%97%E6%8D%B7%E6%8F%90%E5%89%8D%E8%87%B3%E6%B8%85%E6%99%A85%E9%BB%9E%E7%99%BC%E8%BB%8A-2%E6%94%AF%E7%B7%9A%E7%B6%AD%E6%8C%81%E5%8E%9F%E6%99%82%E9%96%93-022400780.html"
        }
       }
      ]
@@ -1194,5 +1133,5 @@
    }
   ]
  },
- "altText": "🌸 今日路跑小報 115年12月16日：國內新開放報名 1 場｜2027中興新村半程馬拉松-興想事成"
+ "altText": "🌸 今日路跑小報 115年12月16日：今日無新開放報名，附路跑新聞"
 }
