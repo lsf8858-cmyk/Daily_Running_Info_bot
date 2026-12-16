@@ -32,7 +32,7 @@ import hero as HERO
 import news
 import source_ahotu as AH
 import source_biji as BJ
-from llm import LLMError, ask_json
+from llm import LLMError, as_obj, ask_json
 
 TW = timezone(timedelta(hours=8))
 HISTORY_FILE = Path(__file__).with_name("history.json")
@@ -86,13 +86,15 @@ def select_foreign_races(cands):
 "distances":"距離，如 全馬／半馬／10K","price":"報名費（如 From 50 USD，沒有就空字串）",
 "reason":"為何值得注意，35 字內"}}]}}"""
     try:
-        data = ask_json(SYSTEM, prompt)
-    except LLMError as e:
+        data = as_obj(ask_json(SYSTEM, prompt), "picks")
+    except Exception as e:  # noqa: BLE001
         print(f"[國外報名] AI 挑選失敗，改列 Ahotu 標示剛開放的前 {n} 場：{e}")
         return [{**c, "name_zh": c["text"][:40], "date": "", "location": "", "distances": "",
                  "price": "", "reason": c["why_candidate"]} for c in cands[:n]]
     out, used = [], set()
     for p in data.get("picks", []):
+        if not isinstance(p, dict):
+            continue
         try:
             i = int(p.get("id"))
         except (TypeError, ValueError):
@@ -274,6 +276,15 @@ def main():
     a = ap.parse_args()
     dry = a.dry_run or os.getenv("DRY_RUN", "").lower() in ("1", "true", "yes")
     force = a.force or os.getenv("FORCE", "").lower() in ("1", "true", "yes")
+
+    # 整理插圖庫（assets/pool → assets/ready）；失敗也不影響推播
+    try:
+        from tools import prepare_pool
+        prepare_pool.main()
+    except Exception as e:  # noqa: BLE001
+        import traceback
+        print(f"[插圖庫] 整理失敗：{e}")
+        traceback.print_exc()
 
     history = load_history()
     today = datetime.now(TW).strftime("%Y-%m-%d")

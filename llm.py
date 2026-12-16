@@ -122,6 +122,10 @@ def _run_models(provider, candidates, call_one, list_models):
 def _check(r, model):
     if r.status_code in (400, 404) and "model" in r.text.lower():
         raise _ModelGone(f"{r.status_code} {r.text[:200]}")
+    if r.status_code == 429 and ("perday" in r.text.lower().replace("_", "")
+                                 or "per day" in r.text.lower()):
+        # 今天的免費額度用完了，等幾分鐘也不會恢復 → 直接換下一個模型／供應商
+        raise _ModelGone("429 今日免費額度已用完")
     if r.status_code in RETRY_STATUS:
         raise _Busy(f"HTTP {r.status_code} {r.text[:200]}")
     if r.status_code != 200:
@@ -239,6 +243,19 @@ def _parse_json(text):
         if m:
             return json.loads(m.group(0))
         raise
+
+
+def as_obj(data, key):
+    """AI 偶爾不照格式，直接回傳清單 [...] 而不是 {key: [...]}；統一轉成 dict。"""
+    if isinstance(data, list):
+        return {key: data}
+    if isinstance(data, dict):
+        if key not in data:  # 例如 {"news": [...]}：取第一個清單欄位
+            for v in data.values():
+                if isinstance(v, list):
+                    return {key: v}
+        return data
+    return {key: []}
 
 
 def ask_json(system, prompt, retries=1):

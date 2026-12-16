@@ -21,7 +21,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import config as C
-from llm import LLMError, ask_json
+from llm import LLMError, as_obj, ask_json
 
 TW = timezone(timedelta(hours=8))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -207,9 +207,11 @@ def llm_pick(region_key, cands):
 - 若符合的不足 {cfg['n']} 則，就選最接近的。
 
 輸出 JSON：{{"picks":[{{"id":編號,"reason":"挑選理由（對應第幾優先、為何重要，30字內）"}}]}}"""
-    data = ask_json(SYSTEM, prompt)
+    data = as_obj(ask_json(SYSTEM, prompt), "picks")
     picks, used = [], set()
     for p in data.get("picks", []):
+        if not isinstance(p, dict):
+            p = {"id": p}
         try:
             i = int(p.get("id"))
         except (TypeError, ValueError):
@@ -249,11 +251,13 @@ def llm_write(region_key, items):
 - 若是賽事開放報名或抽籤的新聞，summary 要寫出賽事日期、報名或抽籤的起訖日期與報名方式（資料中有才寫）。
 
 輸出 JSON：{{"items":[{{"idx":編號,"title_zh":"…","reason":"…","summary":"…"}}]}}"""
-    data = ask_json(SYSTEM, prompt)
+    data = as_obj(ask_json(SYSTEM, prompt), "items")
     out = {}
-    for d in data.get("items", []):
+    for n, d in enumerate(data.get("items", [])):
+        if not isinstance(d, dict):
+            continue
         try:
-            out[int(d.get("idx"))] = d
+            out[int(d.get("idx", n))] = d
         except (TypeError, ValueError):
             continue
     for k, it in enumerate(items):
@@ -270,7 +274,7 @@ def select_region(region_key, cands):
         return []
     try:
         picks = llm_pick(region_key, cands)
-    except LLMError as e:
+    except Exception as e:  # noqa: BLE001 —— AI 任何狀況都不該讓整個推播失敗
         print(f"[{cfg['name']}] LLM 挑選失敗，改用最新排序：{e}")
         picks = [{"id": i, "reason": "依發布時間排序（AI 挑選失敗）"} for i in range(min(cfg["n"], len(cands)))]
     items = []
@@ -281,7 +285,7 @@ def select_region(region_key, cands):
         items.append(it)
     try:
         items = llm_write(region_key, items)
-    except LLMError as e:
+    except Exception as e:  # noqa: BLE001
         print(f"[{cfg['name']}] LLM 摘要失敗，改用 RSS 摘要：{e}")
         for it in items:
             it["title_zh"] = it["title"]

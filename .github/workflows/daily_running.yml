@@ -37,10 +37,6 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: 整理插圖庫（assets/pool → assets/ready）
-        continue-on-error: true
-        run: python tools/prepare_pool.py
-
       - name: 執行路跑機器人
         env:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
