@@ -1,42 +1,48 @@
 [插圖庫] 本次處理 0 張，可用 29 張
-[運動筆記] 解析到 167 場賽事
+[運動筆記] 解析到 168 場賽事
 [跑者廣場] 解析到 133 場賽事
-[國內報名] 合併後共 204 場（跑者廣場補進 37 場運動筆記沒有的）
+[國內報名] 合併後共 204 場（跑者廣場補進 36 場運動筆記沒有的）
 [跑者廣場] 第一次執行：先記錄既有賽事，之後才推新上架的
 [Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
-[國外] 候選 60 則（其中報名／抽籤類 12 則）
-[LLM] gemini 模型 gemini-flash-latest 無法使用，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
-[LLM] gemini 模型 gemini-flash-latest 無法使用，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
+[國外] 候選 60 則（其中報名／抽籤類 13 則）
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；60 秒後重試
+[LLM] gemini / gemini-flash-latest
 [國內] 候選 60 則（其中報名／抽籤類 16 則）
-[LLM] gemini 模型 gemini-flash-latest 無法使用，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
-[LLM] gemini 模型 gemini-flash-latest 無法使用，換下一個
-[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
-[LLM] gemini / gemini-flash-lite-latest
-[封面] 今天的插圖：005_夜跑城市.jpg（插圖庫共 29 張，本輪已用 0 張）
-[Flex] 19,637 bytes
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-latest
+[封面] 今天的插圖：025_花海賽道.jpg（插圖庫共 29 張，本輪已用 0 張）
+[Flex] 20,144 bytes
 
-===== 國內新開放報名（0 場，顯示 0）=====
+===== 國內新開放報名（1 場，顯示 1）=====
+・[新上架・報名中] 2027年新北市土城桐花祭路跑｜116/04/11（日）｜新北市｜21K/10.5K/5K｜報名 11/01 09:00 ～ 01/31 17:00
+  https://running.biji.co/index.php?q=competition&act=info&cid=13298&subtitle=2027%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E5%9C%9F%E5%9F%8E%E6%A1%90%E8%8A%B1%E7%A5%AD%E8%B7%AF%E8%B7%91
 
 ===== 國外新開放報名（0 場）=====
 
 ===== 新聞 國外 3／國內 3 =====
-・2027年利物浦半程馬拉松創紀錄湧入17,000人報名完售（Explore Liverpool）
-  https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGFraDk3MGhMRE9XZXhzNk03WGdBTUNvM0JSUkpDRVd5cW5Wc19PR1kxZTBfeUEzSXBhTENnczJ3dEc0dXVLdlJlbXZSQXU1VVUxUWprS3VkdV9JUF9peWV4M0h0QXhUOE0xdmhuUnlwbnJyNFhVNkFrRU1RdktrV3dQSmVUZVRiVXdoM1BYSmc4WFNfRktQR3J5VQ?oc=5
-・巴黎聖日耳曼We Run系列賽首度進軍亞洲，2027年於新加坡濱海灣登場（SportPlus.sg）
-  https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa29KM3VrSWFENlRlNTdkVUdObTFXRDhlRV9vdlktTTVGU2VOU3MtSFZaRFJMei0xRlBZZVRLLWxvLUp1anVJSC1GU05GQUJHcFhMNThyNFlqM3p1MVljc2RSSjN4bzI4dFRLU19IYldfcnNnVlBKSklBaHlXOVhQdWd2M2VzYjREVWp1ZVNnRjZrOU5sVmlpRl8xMGVzMEhrdU5QZU1oV0VqQk1BaFV1MWVKWmkwdmJxQWtZRnIyOTVDNFlsYnRvQ0M5TzdlMTV2WDF4eXVwOA?oc=5
-・UTMB宣佈將霞慕尼賽事天數從七天縮減為四天（Marathon Handbook）
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE41cndoUWdVZFFTa1l4NHNmMF85WnpUakJMSDlRZS02T05GUUprNkY1X2p1OEl5QmNEMm5TS0hhcWh6ZENvZDAwd045NG1GanFVZmctQXpWTmtGMzZwWGhDY3BLdTZ4eGRS?oc=5
-・2026臺北馬拉松-耶誕歡樂早餐跑BREAKFAST RUN 週六登場 相關交通管制措施 請用路人提前改道行駛（Yahoo新聞）
-  https://news.google.com/rss/articles/CBMijgNBVV95cUxOeEg3Rmp1aXJRX3J6MFVpM3pmbUx2WUdoOU1XX0sxdVFEcGJJMGNFQVAyWGRSal9fM0NfeUVtblY0dUd6aHROeFA0bjlVT1l1VGRvN1FwRW5lblpESHFFZ2pxNmNXMWh1Nkp3RWVyZERyQVpBTjhocVBwWXcxTXd1ekluZElXbzlfTzBOT29tb3ZjSGFKcXY1ZFhTTUJLTVZwUDRpVDF4eG9ncFg1cEw5OHRnbzAwYWxlYXBfOE5WbzF5SjdVSDRwWUhWYl9mNUd3Y0JOS0pEazlMdlZCSGlBRXZ3TlNwbUF3bGg3MkhMZTA5ci1Rb3JtMTQ2UzFsWVVwTHpkcEhsMVNUaEVLM09Bczc5ZU1qQlVOMkg2Z3ZndEhIalpWblhSVjEzaFg3Q2hwc0lhLVJlMm9YVVhMeFQtMVpNdEkwVGJmcVZxOVFJQ2p6NWwwdlVHak52VU1EblVURFhuSVlFaktnZjRBWU16V1EwT18tc1hTM0t4QW94OHRtSXBraDgxS2pQUGNxZw?oc=5
+・瓦倫西亞馬拉松總名額增加千人，抽籤名額卻縮減（Marathon Handbook）
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE8zMnMyN2ktUGJrZ1lONXExeWxIUGdIOVVLN3owYW1yay13VURyMXpTVHBzNXpWT3BQZ3ppbnptQUhBZGdoMUo5TUc4WVpCSmlhQ3ZjSzRMZW9rQndacVNXR0hNYURxNnBwLWc0?oc=5
+・杜哈馬拉松升格白金標，將提供奧運參賽資格（Athletics Weekly）
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxPdXlsaFoyaVdQUUFjSnIwd05YeGU2bmE0V3NQeHBNSlBwWUIyd0p6SEJnMjhfcnFyaUJ5MEU2Qksyd0VhRV9yZ3J1V1E0MnE0Z2lRNmxydXh2dmR0QVQxckp6Sk16Z2ZKMnA5SjdBTUs3VkNwRlhhQkFuODdyTWVUMjJlREE3TE1IWU42dDlneDFEYnFSdEhWWXNmdXg5enR3NmJUYUI0am4xdnNIZkRhNGNPejFydw?oc=5
+・2027雙洋馬拉松賽前開放南非跑者轉讓替補名額（Rising Sun Newspapers）
+  https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ002MlFWeEVFNThDOVRZaUVyS0pBbWhCMUtEV0t3M1k3MDAtbTlUZnMyQkVXbzhxUlcwMl9qQ3lfLUtiNEhmRWlQVl9NMVhvM0VLenU0TWNvNWlfcEh4aFFCREh5d0VLZXJFRVZZREZ2eDBYVE15RlRyWWt6NUtBTnltTjJLeWdRcjluZHJBeEVETFE2aVNCaWNHdzFydGFoR0pacXpkSUlIYTl6NGdTSVZCSk5Rb3hZY1U3c2NvWUQ3d05hcHR6ZHJpQQ?oc=5
 ・Global 6K 台北公益路跑負重組額滿，一般體驗組700元、最晚12月31日截止報名（moonvoke.com）
   https://news.google.com/rss/articles/CBMia0FVX3lxTFBHMjJIZUZYdlUzRlJWcnFSRjJ1UDRCRTlsTW5XLUo5WUwxMGNOYVEyRGEtcDBqZ3RyRk9hRmNGVUpDRW9VNXp6U0liNlkybFNSUTZGaVU3TmtjeUd3VjBfRUpEUDVoNHNscjJN?oc=5
-・台北馬拉松週日登場！北捷提前至清晨5點發車 2支線維持原時間（Yahoo奇摩新聞）
-  https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E9%A6%AC%E6%8B%89%E6%9D%BE%E9%80%B1%E6%97%A5%E7%99%BB%E5%A0%B4-%E5%8C%97%E6%8D%B7%E6%8F%90%E5%89%8D%E8%87%B3%E6%B8%85%E6%99%A85%E9%BB%9E%E7%99%BC%E8%BB%8A-2%E6%94%AF%E7%B7%9A%E7%B6%AD%E6%8C%81%E5%8E%9F%E6%99%82%E9%96%93-022400780.html
-
-[DRY RUN] 未推播、未寫入歷史；Flex JSON 已存成 flex_preview.json
+・臺北馬拉松20日登場！北捷各主線清晨5時提前發車（CTWANT）
+  https://www.ctwant.com/article/511701/
+・台北馬拉松耶誕早餐跑12/19登場 北市警實施交通管制（華視新聞網）
+  https://news.cts.com.tw/cna/local/202612/202612163112681.html
+[LINE] 推播成功
