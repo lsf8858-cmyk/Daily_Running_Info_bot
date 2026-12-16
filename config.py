@@ -1,99 +1,128 @@
+# -*- coding: utf-8 -*-
 """
-設定檔：搜尋關鍵字、優先順序、篩選參數。
-要增減關鍵字或調整優先順序，只改這個檔案即可。
+每日路跑資訊機器人：可調整的設定都集中在這裡。
+改關鍵字、優先順序、篇數，只要改這個檔案即可。
+
+推播內容（LINE Flex carousel，左右滑動）：
+  第 1 頁 🇹🇼 國內新開放報名（運動筆記賽事行事曆）
+  第 2 頁 🌏 國外新開放報名（Ahotu 全球行事曆，AI 挑選）
+  第 3 頁 📰 路跑新聞（國外＋國內，與原本相同）
 """
 
-# ── 每日數量 ──────────────────────────────────────────────
-N_DOMESTIC = 3          # 國內新聞則數
-N_FOREIGN = 3           # 國外新聞則數
-LOOKBACK_DAYS = 2       # 先抓近 2 天；不足再放寬
-FALLBACK_DAYS = 7       # 放寬上限
-MAX_CANDIDATES_TO_LLM = 90   # 第一階段送給 Claude 分類的候選上限
-TOP_PER_REGION_FOR_FETCH = 7 # 每區抓全文、寫摘要的候選數（> 3，留給第二階段淘汰）
+# ═══════════════ A. 國內報名（運動筆記）═══════════════
+BIJI_LIST_URL = "https://running.biji.co/index.php?q=competition"
 
-# ── 優先順序（數字越小越優先）──────────────────────────────
-# 使用者指定 1~6；7~8 為補充類別
-CATEGORIES = {
-    1: "焚化爐／鋼鐵業",
-    2: "各國法規",
-    3: "BAT／BREF 文件",
-    4: "意外事故",
-    5: "專家學者發言",
-    6: "環團記者會",
-    7: "監測調查／研究報告",
-    8: "其他相關",
-}
+# 報名開始時間落在「現在往前 N 小時 ～ 現在往後 M 小時」內，就算新開放報名
+#（往後 M 小時：讓今天稍後、明天才開放的熱門賽事提早提醒）
+BIJI_LOOKBACK_HOURS = 36
+BIJI_LOOKAHEAD_HOURS = 30
 
-# Flex Message 類別標籤顏色
-CATEGORY_COLORS = {
-    1: "#C0392B",
-    2: "#1F618D",
-    3: "#117A65",
-    4: "#D35400",
-    5: "#6C3483",
-    6: "#B7950B",
-    7: "#2E4053",
-    8: "#566573",
-}
+# 平台上新上架、且目前正在報名中的賽事也一起推（第一次執行只記錄、不推）
+BIJI_INCLUDE_NEWLY_LISTED = True
 
-# ── 搜尋關鍵字 ────────────────────────────────────────────
-# 國內：Google News / Bing News 繁中（臺灣）
-QUERIES_ZH = [
-    "戴奧辛",
-    "焚化爐 戴奧辛",
-    "焚化廠 排放 超標",
-    "鋼鐵 空污 重金屬",
-    "中鋼 污染",
-    "電弧爐 戴奧辛",
-    "燒結 戴奧辛",
-    "重金屬 污染",
-    "汞 排放",
-    "鉛 污染",
-    "鎘 污染",
-    "多環芳香烴",
-    "苯駢芘",
-    "PAHs 污染",
-    "集塵灰",
-    "飛灰 重金屬",
-    "排放標準 環境部 預告",
-    "環境部 空氣污染物排放標準",
+# 國內每天最多列幾場（超過會依報名開始時間取前幾場，訊息底部註明還有幾場）
+MAX_DOMESTIC_EVENTS = 10
+
+# ═══════════════ B. 國外報名（Ahotu）═══════════════
+# 依距離分頁抓取；不想要的距離整行刪掉即可
+AHOTU_URLS = [
+    "https://www.ahotu.com/calendar/registration/running/marathon",
+    "https://www.ahotu.com/calendar/registration/running/half-marathon",
+    "https://www.ahotu.com/calendar/registration/running/ultramarathon",
+    "https://www.ahotu.com/calendar/registration/running/10k",
+]
+N_FOREIGN_RACES = 3
+MAX_FOREIGN_CANDIDATES = 50
+
+PRIORITY_FOREIGN_RACES = """
+1. 六大馬（大滿貫）與 World Athletics 金／銀標籤賽事
+2. 臺灣跑者常去的亞洲賽事：日本、韓國、香港、新加坡、泰國、越南、馬來西亞等
+3. 歐美、澳洲具知名度的城市馬拉松或半馬
+4. 有特色、適合跑旅的賽事（景觀、文化、時差好安排）
+"""
+
+# ═══════════════ 共用：排除越野跑 ═══════════════
+# 賽事名稱含這些字就排除（使用者選擇不含越野跑）
+EXCLUDE_RACE_KEYWORDS = ["越野", "山徑", "trail", "skyrace", "sky race", "ultra-trail", "utmb", "fell race"]
+
+# ═══════════════ LINE 訊息額度 ═══════════════
+# 正常情況每天只推 1 則（3 頁滑動也只算 1 則）。
+# 程式出錯時會另推 1 則文字通知；想完全省下這則，改成 False（錯誤仍可在 Actions log 查看）
+NOTIFY_ON_ERROR = True
+
+# ═══════════════ C. 路跑新聞（與原本相同）═══════════════
+INCLUDE_NEWS = True
+
+# ── 每區要推播幾則 ─────────────────────────────
+N_FOREIGN = 3
+N_DOMESTIC = 3
+
+# ── 只看幾小時內的新聞（RSS 發布時間）────────────
+MAX_AGE_HOURS = 48
+
+# ── 每區最多送幾則候選給 LLM 挑選（控制 token 用量）──
+MAX_CANDIDATES_PER_REGION = 60
+
+# ── 國內搜尋關鍵字（Google News / Bing News，繁體中文、臺灣）──
+DOMESTIC_QUERIES = [
+    "路跑",
+    "馬拉松",
+    "半程馬拉松",
+    "馬拉松 報名",
+    "超級馬拉松",
+    "越野跑",
+    "馬拉松 全國紀錄",
+    "跑者 訓練",
+    "路跑 交通管制",
 ]
 
-# 國外：英文
-QUERIES_EN = [
-    "dioxin",
-    "dioxins emissions",
-    "incinerator dioxin",
-    "waste incinerator emissions",
-    "waste-to-energy plant emissions",
-    "steel plant emissions heavy metals",
-    "sinter plant dioxin",
-    "electric arc furnace emissions",
-    "mercury emissions rule",
-    "heavy metal pollution",
-    "lead contamination smelter",
-    "cadmium pollution",
-    "PAH pollution",
-    "polycyclic aromatic hydrocarbons",
-    "benzo(a)pyrene",
-    "BREF best available techniques",
-    "Industrial Emissions Directive",
-    "EPA MACT rule hazardous air pollutants",
+# ── 國外搜尋關鍵字（英文）──────────────────────
+FOREIGN_QUERIES = [
+    "marathon",
+    "marathon world record",
+    "World Marathon Majors",
+    "World Athletics road running",
+    "half marathon record",
+    "trail running UTMB",
+    "ultramarathon",
+    "running study runners research",
 ]
 
-# ── 關鍵字預篩（標題或摘要須至少命中一個，才送 Claude）────────
-PREFILTER_KEYWORDS = [
-    # 中文
-    "戴奧辛", "呋喃", "重金屬", "汞", "鉛", "鎘", "砷", "鉻", "鎳", "銅", "鋅",
-    "多環芳香烴", "苯駢芘", "苯并芘", "PAH", "焚化", "鋼鐵", "電弧爐", "燒結",
-    "集塵灰", "飛灰", "底渣", "煉鋼", "排放標準",
-    # 英文（小寫比對）
-    "dioxin", "furan", "pcdd", "pcdf", "heavy metal", "mercury", "lead ", "cadmium",
-    "arsenic", "chromium", "nickel", "pah", "polycyclic", "benzo(a)pyrene",
-    "benzo[a]pyrene", "incinerat", "waste-to-energy", "energy-from-waste", "steel",
-    "smelter", "arc furnace", "sinter", "bref", "best available techniques",
-    "industrial emissions", "mact", "hazardous air pollutant",
+# ── 選稿優先順序（會原文放進 LLM 提示詞，可直接改）────
+PRIORITY_DOMESTIC = """
+1. 國內賽事動態：新賽事公告、報名開跑／額滿、改期、停辦、交通管制
+2. 國內重要賽事成績：全國紀錄、國手表現、知名賽事（如臺北馬、渣打、萬金石、田中馬等）結果
+3. 政策與制度：體育署、路跑賽事認證、賽事安全規範
+4. 跑步訓練、運動傷害、運動醫學或科學研究（須有具體內容）
+5. 跑者故事、跑團、公益路跑
+"""
+
+PRIORITY_FOREIGN = """
+1. 世界紀錄、六大馬（含新增大滿貫賽事）與 World Athletics 金標賽事成績
+2. 國際賽事重大消息：賽事規則、禁藥案件、報名制度、賽事異動
+3. 跑步訓練、運動生理或運動醫學研究（須有具體研究發現）
+4. 越野跑、超級馬拉松重要賽事（如 UTMB、Western States、Comrades）
+5. 跑鞋與裝備的重大規則或技術變化（非單純商品促銷）
+"""
+
+# ── 標題含這些字就直接排除（業配、抽獎、非路跑的「跑」）──
+EXCLUDE_KEYWORDS = [
+    "抽獎", "開箱", "團購", "優惠碼", "折扣", "業配",
+    "跑票", "跑路", "跑單", "跑馬燈", "選舉", "競選",
+    "giveaway", "discount", "coupon", "deal", "sale",
+    "horse racing", "presidential race", "election",
 ]
 
-# ── LLM ──────────────────────────────────────────────────
-# 供應商、模型、批次大小在 llm.py 與環境變數 LLM_PROVIDER / LLM_MODEL 設定
+# ── 歷史紀錄最多保留幾筆（用來避免重複推播）────────
+HISTORY_KEEP = 600
+
+# ── 文章內文抓取（給 LLM 寫摘要用；抓不到就只用標題與 RSS 摘要）──
+FETCH_ARTICLE_TEXT = True
+ARTICLE_TEXT_MAX_CHARS = 2500
+
+# ── Flex Message 顯示 ──────────────────────────
+BOT_TITLE = "🏃 每日路跑資訊"
+COLOR_REG = "#E65100"
+COLOR_HEADER = "#0B6E4F"
+COLOR_FOREIGN = "#1565C0"
+COLOR_DOMESTIC = "#C62828"

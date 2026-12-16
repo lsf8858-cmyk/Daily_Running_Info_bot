@@ -1,0 +1,74 @@
+name: 每日路跑資訊推播
+
+on:
+  # 主要觸發：cron-job.org 每天 07:30（Asia/Taipei）呼叫 workflow_dispatch
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "試跑：不推播、不寫歷史（結果看 log 或 artifact）"
+        type: boolean
+        default: false
+      force:
+        description: "今天已推過也強制再推"
+        type: boolean
+        default: false
+  # 備援：GitHub 排程常延遲，約台灣時間 08:07；當天推過會自動略過
+  schedule:
+    - cron: "7 0 * * *"
+
+permissions:
+  contents: write   # 回存 history.json
+
+concurrency:
+  group: daily-running
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 執行路跑機器人
+        env:
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_TO: ${{ secrets.LINE_TO }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+        run: python running_bot.py
+
+      - name: 上傳 Flex 預覽（試跑時）
+        if: always() && inputs.dry_run == true
+        uses: actions/upload-artifact@v5
+        with:
+          name: flex_preview
+          path: flex_preview.json
+          if-no-files-found: ignore
+
+      - name: 回存推播紀錄（避免隔天重複）
+        if: success() && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history.json
+          if git diff --cached --quiet; then
+            echo "history.json 沒有變更"
+          else
+            git commit -m "更新推播紀錄 $(TZ=Asia/Taipei date +%F)"
+            git push
+          fi
