@@ -1,0 +1,64 @@
+[運動筆記] 解析到 166 場賽事
+[運動筆記] 第一次執行：已記錄 166 場既有賽事，之後只推新上架的
+[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/marathon
+[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/half-marathon
+[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/ultramarathon
+[Ahotu] 403 https://www.ahotu.com/calendar/registration/running/10k
+[Ahotu] 0/4 頁成功，共 0 場賽事卡片
+[Ahotu] 第一次執行：已記錄 0 場既有賽事
+[Ahotu] 候選 0 場
+[國外] 候選 60 則
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；60 秒後重試
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini / gemini-flash-latest
+[國內] 候選 60 則
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on th；65 秒後重試
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini / gemini-flash-lite-latest
+[LLM] gemini / gemini-flash-latest
+[Flex] 15,456 bytes
+
+===== 國內新開放報名（1 場，顯示 1）=====
+・[已開放報名] 2027中興新村半程馬拉松-興想事成｜116/05/23（日）｜南投縣｜21K/10K/5K/3K｜報名 12/15 11:00 ～ 03/31 23:59
+  https://running.biji.co/index.php?q=competition&act=info&cid=13208&subtitle=2027%E4%B8%AD%E8%88%88%E6%96%B0%E6%9D%91%E5%8D%8A%E7%A8%8B%E9%A6%AC%E6%8B%89%E6%9D%BE-%E8%88%88%E6%83%B3%E4%BA%8B%E6%88%90
+
+===== 國外新開放報名（0 場）=====
+
+===== 新聞 國外 3／國內 3 =====
+・第54屆日本航空檀香山馬拉松誕生歷史性冠軍（KITV）
+  https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ1RrdjloeFF6MTY3aDV4aUFBRjBLTlptRnB3UUpyLVUzd0I0WUF6M0pmV0NGRU03Ylp6QlluYzRXRlpibEd5LUR2dk1UY1haYmFlSXhCZFRxZzVBX0kwclZwcnhKR3FoMEtJNVBPMWR2Z2Z5TkRma2hPdE9iblhPcUdYaGRYbmx6MlhQOUNFeFp6b3NWbWJLMUpTUEVrdEF5VFdCcGZPNnN6MDdVWHIzT21zUmRhWlpkd0lyYk1leG5ZYU56SmJJaVdnUy0?oc=5
+・UTMB白朗峰宣布2027年重大變革：TDS路線反轉且終點規劃擴展（Sportzhub）
+  https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1BreFFwMDNtRGItUS1YUThLbGtJSFJXVDQ5SktCajgzSERxLXdQOExfZnpsZHdqdWsySnZkQ0VyNGhsWUt6b3E0MlAxWjQ3cEFxNC1hTzRiTEMwYWJrUVVYRldlWlNJeTA2MnE0UkVLMy1odXhDeVZ0ZmJMSU5HR1FPdVdGREQ1NEZ1R2xwWkttRFcyOV9NUjNITVhLOFd6WU9nbVo4bjdOcGVHcXRTbzhQaG8wVmFIUk9BMXBPdXR2a2ROTDNyUG1RbzJmMHZjZEswVA?oc=5
+・肯亞跑者因醫療文件問題遭追加禁賽4年（Marathon Handbook）
+  https://news.google.com/rss/articles/CBMickFVX3lxTE5nazBRcnZrTDEya0U2MmxfWnY5SkFfZnUxcE03SEdEWHFBWFhYbUNSZTg2RzAxeTNoS2tDVlFJdUN3ZkdxZ2x4UWpWUXRJYjFIT0kzMURLdjh1QXVFWDhtbDA3QjBQTGp4bFlveUc4a0tXZw?oc=5
+・謝國樑與4,000跑者迎晨曦基隆半程馬拉松跑出港灣城市魅力（基隆市政府）
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HcG5TT3pLS19UbDVkaUhSS0tMcUZxSlNCd1NNaDBib1Y2MGZuQ0pPN3l0TlNkNWtobFRlRzVkYjZNYWNianMtLTAzNnRSUWVROXc3cXd1cFEyT0Q3R3c?oc=5
+・TEL Taiwan連三年贊助2026新竹城市馬拉松熱血落幕（UDN）
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HcVJsV3R6Nzl5aUVNYk1YQ09RbktnWFM2NGFrZ05WUnIwNnE3Sm5JajV4c1pwb2tsTElGMTRVeDUzdVk3R1V2b0N0VUxJWVdD0gFWQVVfeXFMUDVkX3lPNnFJZG9rbzNHaDFQa3dRS2lUdUtfVHcycHZTWlNmWUZLRE5UTWRjY3BId0tVc3hSdnFLV2N0cjJ3Q2NhdENIeW93VnZBckVhNFE?oc=5
+・台中后里「母子鱷魚40週年馬拉松」登場 逾1,500名跑者挑戰山城美景（品傳媒）
+  https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzM2xfdXZEeUVlS1Y1NVkyS2dJcUdIcUhweUdEaDNsQTdkYVlnZXowemZQckhuVDlCemRDM0RVS25GTU9VcXN5akUtZGg0dms?oc=5
+
+[DRY RUN] 未推播、未寫入歷史；Flex JSON 已存成 flex_preview.json
