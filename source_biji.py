@@ -127,6 +127,44 @@ def fetch_events():
     return events
 
 
+def _norm(s):
+    return re.sub(r"[\W_]+", "", s.replace("台", "臺").lower())
+
+
+def is_key_race(name):
+    n = _norm(name)
+    return any(_norm(k) in n for k in getattr(C, "KEY_RACES", []))
+
+
+def merge_sources(primary, others):
+    """把其他來源的賽事併進運動筆記清單；同一天比賽且名稱相近的視為同一場，只留一筆。"""
+    from difflib import SequenceMatcher
+
+    def core(name):
+        return _norm(re.sub(r"20\d{2}|第.{1,4}屆", "", name))
+
+    merged, added = list(primary), 0
+    for e in others:
+        dup = None
+        for p in primary:
+            if not (p.get("race_date") and e.get("race_date")
+                    and p["race_date"].date() == e["race_date"].date()):
+                continue
+            a, b = core(p["name"]), core(e["name"])
+            if a and b and (a in b or b in a or SequenceMatcher(None, a, b).ratio() >= 0.6):
+                dup = p
+                break
+        if dup:
+            for k in ("fee", "reg_start", "reg_end", "distances", "url"):
+                if not dup.get(k) and e.get(k):
+                    dup[k] = e[k]                      # 運動筆記缺的欄位用跑者廣場補
+        else:
+            merged.append(e)
+            added += 1
+    print(f"[國內報名] 合併後共 {len(merged)} 場（跑者廣場補進 {added} 場運動筆記沒有的）")
+    return merged
+
+
 def _excluded(name):
     low = name.lower()
     return any(k.lower() in low for k in C.EXCLUDE_RACE_KEYWORDS)
@@ -143,7 +181,12 @@ def pick_new_registrations(events, history, now=None):
     now = now or datetime.now(TW)
     seen = history.setdefault("biji_seen", {})
     pushed = set(history.setdefault("biji_pushed", []))
-    first_run = not seen
+    # 「第一次執行」依來源分開判斷（跑者廣場的 cid 以 rp: 開頭），避免新加來源時把既有賽事全當成新上架
+    first_run_src = {
+        "rp": not any(k.startswith("rp:") for k in seen),
+        "biji": not any(not k.startswith("rp:") for k in seen),
+    }
+    first_run = all(first_run_src.values())
     lo = now - timedelta(hours=C.BIJI_LOOKBACK_HOURS)
     hi = now + timedelta(hours=C.BIJI_LOOKAHEAD_HOURS)
 
@@ -159,7 +202,8 @@ def pick_new_registrations(events, history, now=None):
         if lo <= e["reg_start"] <= hi:
             e["tag"] = "已開放報名" if e["reg_start"] <= now else _upcoming_label(e["reg_start"], now)
             out.append(e)
-        elif (C.BIJI_INCLUDE_NEWLY_LISTED and is_new_listing and not first_run
+        elif (C.BIJI_INCLUDE_NEWLY_LISTED and is_new_listing
+              and not first_run_src["rp" if e["cid"].startswith("rp:") else "biji"]
               and e["reg_start"] <= now):
             e["tag"] = "新上架・報名中"
             out.append(e)
@@ -168,10 +212,15 @@ def pick_new_registrations(events, history, now=None):
     for e in events:
         seen.setdefault(e["cid"], today)
 
-    out.sort(key=lambda e: e["reg_start"])
+    # 重點賽事（config.KEY_RACES）排最前面，其餘依報名開始時間
+    for e in out:
+        e["is_key"] = is_key_race(e["name"])
+    out.sort(key=lambda e: (not e["is_key"], e["reg_start"]))
     total = len(out)
-    if first_run:
-        print(f"[運動筆記] 第一次執行：已記錄 {len(seen)} 場既有賽事，之後只推新上架的")
+    for src, first in first_run_src.items():
+        if first:
+            name = "跑者廣場" if src == "rp" else "運動筆記"
+            print(f"[{name}] 第一次執行：先記錄既有賽事，之後才推新上架的")
     return out[:C.MAX_DOMESTIC_EVENTS], total
 
 

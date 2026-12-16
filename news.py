@@ -150,11 +150,16 @@ def collect(region_key, history):
                 pool.append(it)
 
     pool.sort(key=lambda x: x["time"] or datetime(1970, 1, 1, tzinfo=timezone.utc), reverse=True)
-    # 國外區：標題像「開放報名／抽籤」的排到最前面，避免被候選數上限截掉
-    reg_kw = [w.lower() for w in getattr(C, "FOREIGN_REG_KEYWORDS", [])] if region_key == "foreign" else []
+    # 標題像「開放報名／抽籤」或含重點賽事名稱的排到最前面，避免被候選數上限截掉
+    kw_name = "FOREIGN_REG_KEYWORDS" if region_key == "foreign" else "DOMESTIC_REG_KEYWORDS"
+    reg_kw = [w.lower() for w in getattr(C, kw_name, [])]
+    key_kw = [re.sub(r"[\W_]+", "", k.replace("台", "臺").lower()) for k in getattr(C, "KEY_RACES", [])]
     for it in pool:
-        it["is_reg"] = bool(reg_kw) and any(w in it["title"].lower() for w in reg_kw)
-    pool.sort(key=lambda x: not x["is_reg"])  # 穩定排序：同類仍依時間新到舊
+        low = it["title"].lower()
+        flat = re.sub(r"[\W_]+", "", low.replace("台", "臺"))
+        it["is_reg"] = bool(reg_kw) and any(w in low for w in reg_kw)
+        it["is_key"] = bool(key_kw) and any(k and k in flat for k in key_kw)
+    pool.sort(key=lambda x: (not (x["is_reg"] and x["is_key"]), not x["is_reg"], not x["is_key"]))
     pool = pool[:C.MAX_CANDIDATES_PER_REGION]
     n_reg = sum(1 for x in pool if x["is_reg"])
     print(f"[{cfg['name']}] 候選 {len(pool)} 則" + (f"（其中報名／抽籤類 {n_reg} 則）" if reg_kw else ""))
@@ -192,9 +197,9 @@ def llm_pick(region_key, cands):
     lines = []
     for i, c in enumerate(cands):
         t = c["time"].astimezone(TW).strftime("%m/%d %H:%M") if c["time"] else "時間不明"
-        tag = "★報名/抽籤 " if c.get("is_reg") else ""
+        tag = ("★報名/抽籤 " if c.get("is_reg") else "") + ("⭐重點賽事 " if c.get("is_key") else "")
         lines.append(f"[{i}] {tag}{c['title']}｜{c['source']}｜{t}｜{c['desc'][:120]}")
-    prompt = f"""以下是{cfg['name']}路跑相關新聞候選（編號｜標題｜來源｜時間｜摘要片段；★ 表示標題含報名／抽籤字詞，僅供參考，仍須確認內容）：
+    prompt = f"""以下是{cfg['name']}路跑相關新聞候選（編號｜標題｜來源｜時間｜摘要片段；★ 表示標題含報名／抽籤字詞、⭐ 表示使用者追蹤的重點賽事，僅供參考，仍須確認內容）：
 
 {chr(10).join(lines)}
 

@@ -32,6 +32,7 @@ import hero as HERO
 import news
 import source_ahotu as AH
 import source_biji as BJ
+import source_runnersplaza as RP
 from llm import LLMError, as_obj, ask_json
 
 TW = timezone(timedelta(hours=8))
@@ -212,33 +213,40 @@ def bubble_none(dom_ok, races_ok):
 
 
 def build_message(dom, dom_total, dom_ok, races, races_ok, nf, nd, hero_url=None):
-    """日系風格輪播：封面＋國內報名 →（國外報名）→ 新聞（每頁上國外、下國內）。"""
+    """日系風格輪播：封面＋國內報名（多頁往右滑）→（國外報名）→ 國外新聞 → 國內新聞。"""
     foreign_on = getattr(C, "INCLUDE_FOREIGN_RACES", True)
+    news_pages = len(FS.bubbles_news(nf, nd)) if C.INCLUDE_NEWS else 0
+    # LINE 輪播最多 12 頁：先保留新聞與國外報名頁，剩下的給國內報名
+    max_dom_pages = max(1, 12 - news_pages - (1 if foreign_on else 0))
+    max_dom_pages = min(max_dom_pages, getattr(C, "DOMESTIC_MAX_PAGES", 8))
 
     def assemble(dom_list):
-        bubbles = [FS.bubble_cover(dom_list, dom_total, dom_ok, C.BIJI_LIST_URL, hero_url)]
+        bubbles, shown = FS.bubbles_domestic(
+            dom_list, dom_total, dom_ok, C.BIJI_LIST_URL, hero_url,
+            first_n=getattr(C, "DOMESTIC_FIRST_PAGE", 3),
+            per_page=getattr(C, "DOMESTIC_PER_PAGE", 5), max_pages=max_dom_pages)
         if foreign_on:
             bubbles.append(FS.bubble_foreign_races(races, races_ok))
         if C.INCLUDE_NEWS:
             bubbles += FS.bubbles_news(nf, nd)
-        return {"type": "flex", "contents": {"type": "carousel", "contents": bubbles[:12]}}
+        return {"type": "flex", "contents": {"type": "carousel", "contents": bubbles[:12]}}, shown
 
-    msg = assemble(dom)
-    # LINE 單則訊息上限約 50KB；超過就減少國內列數
+    msg, shown = assemble(dom)
+    # LINE 單則訊息上限約 50KB；超過就減少國內場數
     while len(json.dumps(msg, ensure_ascii=False).encode()) > 45000 and dom:
         dom = dom[:-1]
-        msg = assemble(dom)
+        msg, shown = assemble(dom)
 
     today = news.roc_date(datetime.now(TW))
     if dom_total:
         alt = f"{C.BOT_TITLE} {today}：國內新開放報名 {dom_total} 場"
-        alt += "｜" + "、".join(e["name"] for e in dom[:3])
+        alt += "｜" + "、".join(e["name"] for e in shown[:3])
     else:
         alt = f"{C.BOT_TITLE} {today}：今日無新開放報名" + ("，附路跑新聞" if (nf or nd) else "")
     if foreign_on and races:
         alt += f"｜國外 {len(races)} 場"
     msg["altText"] = alt[:390]
-    return msg, dom
+    return msg, shown
 
 
 # ═════════════════════════ LINE ═════════════════════════
@@ -292,13 +300,18 @@ def main():
         print(f"今天（{today}）已推播過，略過。如需重推請用 force。")
         return
 
-    # A. 國內報名
+    # A. 國內報名：運動筆記＋跑者廣場（任一個成功就照常推播）
     try:
         events = BJ.fetch_events()
-        dom_ok = bool(events)
     except requests.RequestException as e:
         print(f"[運動筆記] 抓取失敗：{e}")
-        events, dom_ok = [], False
+        events = []
+    if getattr(C, "INCLUDE_RUNNERSPLAZA", True):
+        try:
+            events = BJ.merge_sources(events, RP.fetch_events())
+        except Exception as e:  # noqa: BLE001 —— 第二來源失敗不影響第一來源
+            print(f"[跑者廣場] 抓取或解析失敗：{e}")
+    dom_ok = bool(events)
     dom, dom_total = BJ.pick_new_registrations(events, history) if dom_ok else ([], 0)
 
     # B. 國外報名（config.INCLUDE_FOREIGN_RACES = False 時略過）

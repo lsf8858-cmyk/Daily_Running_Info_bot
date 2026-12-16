@@ -4,6 +4,7 @@ LINE Flex 版面（日系手繪風）：奶油色底、粉嫩配色、圓角卡�
 
 輪播順序（左右滑動）：
   第 1 頁：封面插圖＋🇹🇼 國內新開放報名（沒有就顯示「今天沒有新開放報名的賽事」）
+           場數多時往右多開幾頁（第 1 頁 3 場、之後每頁 5 場，可在 config.py 調整）
   （國外報名頁，只在 config.INCLUDE_FOREIGN_RACES = True 時出現）
   第 2 頁：🌏 國外路跑新聞（3 則）
   第 3 頁：🇹🇼 國內路跑新聞（3 則）
@@ -96,9 +97,11 @@ def _fmt_date(d):
 
 
 def _fmt_reg(e):
+    def f(x):  # 只有日期（跑者廣場）時不顯示 00:00／23:59
+        return f"{x:%m/%d}" if (x.hour, x.minute) in ((0, 0), (23, 59)) else f"{x:%m/%d %H:%M}"
     s, t = e.get("reg_start"), e.get("reg_end")
-    a = f"{s:%m/%d %H:%M}" if s else "?"
-    b = f"{t:%m/%d %H:%M}" if t else "額滿為止"
+    a = f(s) if s else "即日起"
+    b = f(t) if t else "額滿為止"
     return f"{a} ～ {b}"
 
 
@@ -110,10 +113,11 @@ def _domestic_card(e):
         {"type": "box", "layout": "horizontal", "spacing": "sm", "contents": [
             _chip(e["tag"], SAKURA if open_now else SUN),
             {"type": "filler"}]},
-        _t(e["name"], weight="bold", size="sm", maxLines=2),
+        _t(("⭐ " if e.get("is_key") else "") + e["name"], weight="bold", size="sm", maxLines=2),
         _t(f"📅 {_fmt_date(e.get('race_date'))}　📍 {e.get('city') or '—'}", size="xs", color=INK),
         _t(f"🏃 {dist}", size="xs", color=INK, maxLines=1),
-        _t(f"📝 報名 {_fmt_reg(e)}", size="xxs", color=SOFT),
+        _t(f"📝 報名 {_fmt_reg(e)}" + (f"　💰 {e['fee']}" if e.get("fee") else ""),
+           size="xxs", color=SOFT, wrap=True),
     ]
     if e.get("postponed"):
         rows.append(_t("⚠️ 有延期／改期紀錄，請以報名頁為準", size="xxs", color="#D9534F"))
@@ -124,22 +128,51 @@ def _domestic_card(e):
             "contents": rows}
 
 
-def bubble_cover(dom, dom_total, dom_ok, list_url, hero_url=None):
+def bubbles_domestic(dom, dom_total, dom_ok, list_url, hero_url=None,
+                     first_n=3, per_page=5, max_pages=8):
+    """
+    國內新開放報名：第 1 頁（有封面插圖）放 first_n 場，之後每頁 per_page 場往右滑。
+    回傳 (bubbles, 實際顯示的賽事清單)。
+    """
     today = datetime.now(TW)
-    head = _header("🌸 今日路跑小報", f"{_roc(today)}｜國內新開放報名 {dom_total} 場")
+    sub = f"{_roc(today)}｜國內新開放報名 {dom_total} 場"
+    btn = [{"type": "button", "style": "primary", "height": "sm", "color": SAKURA,
+            "action": {"type": "uri", "label": "運動筆記全部賽事", "uri": list_url}}]
     if not dom_ok:
-        body = [_empty("今天讀不到運動筆記的賽事行事曆（網站可能暫時連不上）")]
-    elif not dom:
+        body = [_empty("今天讀不到賽事行事曆（網站可能暫時連不上）")]
+        return [_bubble(_header("🌸 今日路跑小報", sub), body, btn, hero=_hero(hero_url))], []
+    if not dom:
         body = [_t("🇹🇼 國內新開放報名", weight="bold", color=SAKURA),
                 _empty("今天沒有新開放報名的賽事喔～\n滑過去看看路跑新聞吧 ➜")]
-    else:
-        body = [_t("🇹🇼 國內新開放報名", weight="bold", color=SAKURA)] + [_domestic_card(e) for e in dom]
-        if dom_total > len(dom):
-            body.append(_t(f"…還有 {dom_total - len(dom)} 場，請到運動筆記查看", size="xxs",
-                           color=SOFT, align="center"))
-    footer = [{"type": "button", "style": "primary", "height": "sm", "color": SAKURA,
-               "action": {"type": "uri", "label": "運動筆記全部賽事", "uri": list_url}}]
-    return _bubble(head, body, footer, hero=_hero(hero_url))
+        return [_bubble(_header("🌸 今日路跑小報", sub), body, btn, hero=_hero(hero_url))], []
+
+    pages = [dom[:first_n]]
+    rest = dom[first_n:]
+    while rest and len(pages) < max_pages:
+        pages.append(rest[:per_page])
+        rest = rest[per_page:]
+    shown = [e for pg in pages for e in pg]
+    n = len(pages)
+
+    out = []
+    for i, pg in enumerate(pages):
+        body = ([_t(f"🇹🇼 國內新開放報名" + (f"　1/{n}" if n > 1 else ""), weight="bold", color=SAKURA)]
+                if i == 0 else [])                       # 第 2 頁起標題已在頁首
+        body += [_domestic_card(e) for e in pg]
+        last = i == n - 1
+        if not last:
+            body.append(_t(f"還有 {len(shown) - sum(len(p) for p in pages[:i + 1])} 場，往右滑 ➜",
+                           size="xxs", color=SAKURA, align="end", weight="bold"))
+        elif dom_total > len(shown):
+            body.append(_t(f"…另有 {dom_total - len(shown)} 場，請到運動筆記或跑者廣場查看",
+                           size="xxs", color=SOFT, align="center"))
+        if i == 0:
+            out.append(_bubble(_header("🌸 今日路跑小報", sub), body, btn if last else None,
+                               hero=_hero(hero_url)))
+        else:
+            out.append(_bubble(_header(f"🇹🇼 國內新開放報名 {i + 1}/{n}", sub, SAKURA), body,
+                               btn if last else None))
+    return out, shown
 
 
 # ═════════════════════ 國外報名頁（預設關閉）═════════════════════
