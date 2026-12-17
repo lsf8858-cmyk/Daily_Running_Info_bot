@@ -1,5 +1,5 @@
 {
- "last_push_date": "2026-12-17",
+ "last_push_date": "2026-12-18",
  "news_items": [
   {
    "date": "2026-12-16",
@@ -60,6 +60,36 @@
    "date": "2026-12-17",
    "title": "台北馬拉松耶誕早餐跑12/19登場 北市警實施交通管制",
    "link": "https://news.cts.com.tw/cna/local/202612/202612163112681.html"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "RRW: Tebello Ramakongoana (2:10:18) and Cynthia Limo (2:30:18) victorious, Molly Seidel runs 2:33:48 at JAL Honolulu Marathon",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1hVa2ZFOHBFQmktUHlvdTJfb1I2NktwSXhzVEVHcDJYQWpoN0dORmljNTVmRGtUbG0wS1BOVUVxQWFua1VsRXpPQ21iZGd0c2tjOGh1YTg0bDJ2VlRXdS1MaHZZSDhpVUxTU3QyLUE4Z1BZWFVGQVhkR2tscDZNZkx4c1k2am9wVU1FR0F2di1lbzBfUWk4dGRWb2hrRlY2?oc=5"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Brazilian Amateur Who Ran 2:57 Gets Three-Year Doping Ban",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeEVHRG9tQWt6X3BUcUx4aEFYWl9UejNmY1d0d3FMWldlelhtcHJLYVRDbGZSallabC05Q3ZHOW1Kc0g4bWFyZllJN0VwYm05cndHVzBudWlORUlXbjF4V0VVNXJ5bm9iWE1UWGpjWE11ZFYwa3A0Xy14ZXc0U3k0aUxsTEs?oc=5"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "World Trail Majors unveils ambitious 2027 calendar with 12 races across five continents",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW00N0sxTGdZY0xjRFlDU0JzOU5DZFBWbV84RFFtNl9lWGJ4eTduWVprT0ZrckRUTDNhR2hDdU5IaThMRFRIWDFTMUt5cy12UkJReFh1NlBVMy1YOU5RWUVpd3RoMXJvVmh0ZkFVQU52bzNEcnBPS2w5d2laM1B0TmI0UW1kZExfMnkxWnlwRC0ydGJHb3hqdllybWNDaXBLMm1EbTlkcXl0VjlXQXZQWkw2cE9ubUZtNTVQUQ?oc=5"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "台灣世界展望會Global 6K For Water公益路跑報名倒數 為永續水資源而跑",
+   "link": "https://www.setn.com/news/1957238"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "「瑞穗柚花星光夜跑」將於明年二月十二日報名截止",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56MXhMU080MGhjX29mZjhFWk03S21nQ0djUS16Z3NXQkdIRFFKWEp1aWR0c0R2cnBHckZtWWlobnpna0lrbEoyeTRn?oc=5"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "台北馬拉松12/20開跑 交管禁人車通行",
+   "link": "https://news.cts.com.tw/cna/local/202612/202612173113004.html"
   }
  ],
  "biji_seen": {
@@ -266,17 +296,22 @@
   "rp:20270912:TaipeiCityRun臺北城市路跑賽": "2026-12-17",
   "rp:20270926:長庚紀念醫院永慶盃路跑": "2026-12-17",
   "rp:20271024:長榮航空馬拉松": "2026-12-17",
-  "rp:20271114:NSRUN南山人壽半程馬拉松": "2026-12-17"
+  "rp:20271114:NSRUN南山人壽半程馬拉松": "2026-12-17",
+  "13301": "2026-12-18",
+  "13302": "2026-12-18",
+  "rp:20270328:雙溪馬拉松征服不厭亭": "2026-12-18"
  },
  "biji_pushed": [
   "13208",
-  "13298"
+  "13298",
+  "13301"
  ],
  "ahotu_pushed": [],
  "ahotu_seen": {},
  "hero_used": [
-  "025_花海賽道.jpg"
+  "025_花海賽道.jpg",
+  "011_梅雨小跑.jpg"
  ],
- "hero_date": "2026-12-17",
- "hero_today": "025_花海賽道.jpg"
+ "hero_date": "2026-12-18",
+ "hero_today": "011_梅雨小跑.jpg"
 }
