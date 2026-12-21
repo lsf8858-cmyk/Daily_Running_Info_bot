@@ -1,2 +1,51 @@
 [插圖庫] 本次處理 0 張，可用 29 張
-今天（2026-12-21）已推播過，略過。如需重推請用 force。
+[運動筆記] 解析到 162 場賽事
+[跑者廣場] 解析到 134 場賽事
+[國內報名] 合併後共 199 場（跑者廣場補進 37 場運動筆記沒有的）
+[Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
+[RSS 失敗] google https://news.google.com/rss/search?q=marathon+entries+open+when%3A2d&hl=en-US&gl=US&ceid=U… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=marathon+entries+open+when%3A2d&hl=en-US&gl=US&ceid=US:en
+[國外] 候選 60 則（其中報名／抽籤類 6 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini / gemini-flash-latest
+[國內] 候選 60 則（其中報名／抽籤類 21 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-latest
+[封面] 今天的插圖：002_雨後山路.jpg（插圖庫共 29 張，本輪已用 5 張）
+[Flex] 23,679 bytes
+
+===== 國內新開放報名（3 場，顯示 3）=====
+・[新上架・報名中] 116年臺中市體育總會理事長盃北區路跑嘉年華｜116/03/13（六）｜臺中市｜51K/43K/34K/21.8K/9K/4.8K｜報名 12/01 00:00 ～ 03/27 23:59
+  https://running.biji.co/index.php?q=competition&act=info&cid=13305&subtitle=116%E5%B9%B4%E8%87%BA%E4%B8%AD%E5%B8%82%E9%AB%94%E8%82%B2%E7%B8%BD%E6%9C%83%E7%90%86%E4%BA%8B%E9%95%B7%E7%9B%83%E5%8C%97%E5%8D%80%E8%B7%AF%E8%B7%91%E5%98%89%E5%B9%B4%E8%8F%AF
+・[新上架・報名中] 2027 理想生活：跑癮症候群 路跑活動｜116/04/11（日）｜新北市｜10K/3.5K｜報名 12/17 00:00 ～ 01/29 23:59
+  https://running.biji.co/index.php?q=competition&act=info&cid=13303&subtitle=2027+%E7%90%86%E6%83%B3%E7%94%9F%E6%B4%BB%EF%BC%9A%E8%B7%91%E7%99%AE%E7%97%87%E5%80%99%E7%BE%A4+%E8%B7%AF%E8%B7%91%E6%B4%BB%E5%8B%95
+・[新上架・報名中] 2027鄉鎮之美公益馬拉松—臺中大里場｜116/03/13（六）｜臺中市｜53K/42.4K/31.8K/21.2K/10.6K/5.4K｜報名 12/18 00:00 ～ 02/20 23:59
+  https://running.biji.co/index.php?q=competition&act=info&cid=13304&subtitle=2027%E9%84%89%E9%8E%AE%E4%B9%8B%E7%BE%8E%E5%85%AC%E7%9B%8A%E9%A6%AC%E6%8B%89%E6%9D%BE%E2%80%94%E8%87%BA%E4%B8%AD%E5%A4%A7%E9%87%8C%E5%A0%B4
+
+===== 國外新開放報名（0 場）=====
+
+===== 新聞 國外 3／國內 3 =====
+・第13屆拉達克馬拉松將於9月10日至13日登場，現已開放報名（DD News）
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmhUSjYtMHBUUTFGVVYwako5VUxxblZ1X0dYNGJwWlRJM09XRGRZWGFmZng1QUhxZkdseVA0TXNnMktZWGt2T05kNEhSTTcyeG5DdU5YeE9pc2VzUW9Gejcyc3c1bGZCOXJlS2wzSVRNS1dQU2c2VmR3WkI2TGg3dXZReHVQQV9XQi1nZkVxVVNjSWp6bEV2UkJNdFo?oc=5
+・聖塔芭芭拉半程馬拉松昏厥跑者體內驗出藥物反應與致命肌肉病症（Yahoo Sports）
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxOekFDcWU1dDlnNENtRjVYWmNPMlo3R0cxMmlKM25jeGZEQ18yOGVGa1NBaFJFVVI0WlY1Y2UzWXZLSjhwMEpDcDJjMDFVd2V6Nm13LW40b3RGeG54MjRIaS1wZ091dVBMMWJzbjVaT0hzZHRLNHc3V0xTUUJRUjFCRnQ1X0lNVGgzRXRHcjYxZ21HbF8xT25Nag?oc=5
+・柏林2028年分齡世錦賽門檻出爐，參賽成績要求遠超BQ標準（Marathon Handbook）
+  https://news.google.com/rss/articles/CBMigAFBVV95cUxQdkUzbWlXbUdhOHJYY3NlSDNkakZIaVdYLUt2TmdsX0hKdGNja0ROYXdUSURjZHRfSGQ3R3lfeFE3Z2ctMTFicjFQOFcwR0NFZ1lDUWFRdGh6c1hOUWJ1SU16RWFEaFVabXpkSWJ1bEUzcmVfV0hGNUVTalJkNEx6SA?oc=5
+・2026 臺北馬拉松：周庭印、張芷瑄摘國內男女優勝；巴林選手破女子組全馬賽道成績！（Don1Don 動一動）
+  https://news.google.com/rss/articles/CBMi1AJBVV95cUxPQW9teUhpMFVMV29GZU1OTmRHaFdMZTN3UGVFMjlScGJwaUJHQlhVNHNsdGZ6RGVGLWs4OURqSFpsTmNmSG9fM1h5ZU13ay1maGJNam1hczRkSnFrSkhicGNjMXVsX1hGZkVxMXdHSGM4U25hQ1hTREJ5XzZJT29JbURpdWktNHZwVkpHdVJ5R25xOUMzSE5yVWxPNlJGTFJNMWJhXzdUQXBEaVl6MDVsMFZka3dWZjE2ZlFXcGJ0VkVFOENKZjM0aWVNS1RoaE1FNnFPOHpFTjNULUJ3OUVaS1RTeno4aDRvTGFZZExQQ01Mbk5HdGNZMXFDanJCdzkyRGJWS082Mm1IU2pJYTN1ZFFpR3o1N1MyS3NJTjZZNmxTMzR4U2lnSEdQRndUNGdMMEhSSzhNUDhPd1ZBWHFvTng4d2M0a08wQllxSWNGNXIwREU2?oc=5
+・台北馬拉松跑者與行人險撞 體育局：精進引導措施（華視新聞網）
+  https://news.cts.com.tw/cts/general/202612/202612213114338.html
+・移動式DJ台陪跑！萬金石馬拉松25週年音樂跑聚登場 親子共跑享受運動樂趣（UDN）
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLb2s5U3Qxd2hacVVyZGtOSVlQXzNpSF9RdXZKcmtDdWN6bm9GdV9xUFphY1R5S25aNmVlV0gwcjdXY3ZjdGpFa1owcEdmN0Fn0gFWQVVfeXFMTUlGVDVibE5DbWlmT0k2WkxrMDBUWWx6YmhtYlFVRl9EVmpVeU1JTnhMbHFmc2ZXdlA4M0RjV3ZDTl9pTW44QUdvVlhraThTRXdxV2VHbFE?oc=5
+[LINE] 推播成功
