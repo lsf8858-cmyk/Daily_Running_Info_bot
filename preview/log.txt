@@ -1,2 +1,44 @@
 [插圖庫] 本次處理 0 張，可用 29 張
-今天（2026-12-22）已推播過，略過。如需重推請用 force。
+[運動筆記] 解析到 160 場賽事
+[跑者廣場] 解析到 129 場賽事
+[國內報名] 合併後共 196 場（跑者廣場補進 36 場運動筆記沒有的）
+[Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
+[RSS 失敗] google https://news.google.com/rss/search?q=half+marathon+record+when%3A2d&hl=en-US&gl=US&ceid=US… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=half+marathon+record+when%3A2d&hl=en-US&gl=US&ceid=US:en
+[國外] 候選 60 則（其中報名／抽籤類 14 則）
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)；60 秒後重試
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini / gemini-flash-lite-latest
+[國內] 候選 60 則（其中報名／抽籤類 14 則）
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini / gemini-flash-latest
+[封面] 今天的插圖：016_跑團集合.jpg（插圖庫共 29 張，本輪已用 6 張）
+[Flex] 19,186 bytes
+
+===== 國內新開放報名（0 場，顯示 0）=====
+
+===== 國外新開放報名（0 場）=====
+
+===== 新聞 國外 3／國內 3 =====
+・2027年RBC布魯克林半馬抽籤開放至1月6日截止（Bushwick Daily）
+  https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2pPVkpJTS1QM2JMY3hMYVZybmRIM0hwM194S1JBWFFFaHlGT1hFSkEwc3RTdWNPZWRRRkFrbk9rek9CQUNWUWpfV1JEeDVheHkzb1ZlcUVQc1E1T3pNLXFNSFMxcjhCUGVoeW9XUUlfanMwV0k1eDZSZFllaXppeTNzelZZd3k5T09RWi13c1NfRmlJTFNGVmhzcmFpVzNhZEM0NlJyQ0JEWHo0SWhuOUhIUV84T3JyOHU3X2dyNzIxWHVqcjZvUk9XaDBYaUU?oc=5
+・美國越野文化重回酒鄉：索諾瑪秋季經典賽與經典湖索諾瑪50英里越野賽開放抽籤（Endurance Sportswire）
+  https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDFwT2t1UTZxdW9fajN1RXpkeWZMcGJPaVVPT3NiRUV4NmExMUxnTEtaaUF0UWg4V0E5ZlY3TUljd25XV1AxU1hHaWFSUzVxWm8tZ0p5UzIteHZTUGZMQnpxNFQ1ZExDd0xzSVRzcmZxQUFEX2J6RHU5cWtjYzYzZVprWTcwWFl5d1ZNTG12MXlPRWktRENFUkNnWU5vam1RbWwtWWJlZ2x4aTQteDlyVGhSRnpyRktOZndRR0VxdTRVQ3lqeUdLUHhSa1lDR1JtNWYyZm1JenNFS3lOdWlNaEhXbnlnbFFp?oc=5
+・2026年拉賈斯坦邦運動會在席卡爾展開：21,238名選手報名，包含80歲參賽者（Bhaskar English）
+  https://news.google.com/rss/articles/CBMizAFBVV95cUxONHNkOUdCWENhejRlRnhSellLb25VN2dWQll4dTZnZVR0WTBKc0FncEdWUXlmVFJaYS1QNWJPeW5CQWVRcnlWanNHallwdWlwaWkzaExyc1IzUUJqUEszcUtlMHhSU1ZvcHItT1BzMnBWdGtaWmdXYXpxdWdiVnRPbW02ZV9uUnhfQjg3QllWTjUwaE5LVzVmUUJiMDFKWXNKZklNRW1jR3MyLTE5Rnl2cjdMa0dSWUlFam9RRkxfdk5TdXF6QVg0RHFoMDfSAdIBQVVfeXFMTTVUMjJfZVp1cUlKeFp3eUlEOXAzd0lzTmRRbWg4Z3VSWFNqNEJxVXhGcEcyMGtkTmxiWWZoSmxldnFianljZTJmSS1tSHJsWEl0WHVfMF9QT0h4ZDQ1MzBHNVhlOWM3Sk0zNnNxaG5tQVNjczQ1a2VwbVlBNEhGdjFKYUEyUk1CYTVrQ2NjeVNUZFRsSmRIb1ZDSjdtVi1lRllheHduVDBkNnViVEJvX1k0a0tZOEhmYTZuWjRhNXc0Sk95X1JpalhBcERrY2s0UlNR?oc=5
+・萬金石馬拉松迎25週年 麥當勞坡正式走入歷史（maygoddejia.com.tw）
+  https://news.google.com/rss/articles/CBMiS0FVX3lxTE56ak5XeGpTWU8tVHpfLXZIZGZwUklBanhDSzFnODdKemJZQnQzRlNsbXdSMjBTcWZzMmlxU1p4TGY0Z3p0X2xTb3lmNA?oc=5
+・台北馬拉松報名創歷年新高 賽後交管爭議警懲處相關人員（Facebook）
+  https://news.google.com/rss/articles/CBMi3AdBVV95cUxOMjRHMlVIMzVxckdpSjNCQTNMZzRfRGQ3bVFDUHVSNEduR1hxcE0zMWRRV1R6d0RJb01mWEc1S3ZSLVBiQmZvWG4ybjBVX2dqNkRVa0toSUhhRGhEZ280Qk1xeXZyUW5jcGM1QXA3SElROHVxdm9pUkZmSTVLLU0wbTdGUXI2VVZkVGV3RlN0amFTcVRVVGpGcUh3VGxGcTlxWThqeGhnMFFpVlhpNkdGRUxsd2hNU0I3QjJzUmFaU1dNeHBwNmhyRlFONktMMTVVdGlpZ1FqUm5Bd0xSbnZmS2l4UXFqNFd2UmlxMVY0RnNlQ0QtS0lnSkdhTFgtMXk0RjFiRzlHYXFpSlFHaFJfT1Yzb3A1LWMxa0U5dFJvalh1eTdnTVFyMnlkR19IU3lDTmJaWVRWSGRoUk1PU2RrNl81Mm53OUd5MXVnYzBJQmg3UWtsVEJXOE54Sk5uNzVSdnh2bi04T2x0TFY1bXJKU2FoYjY5R053ZHQ0RWVGNjQ4aVNNUTIzQzVUTDVuVW5tNU8yWFE3XzFxRDVRUVR1elE4U19VcVJvTHotbF9laktMVEZWZ0dLZ2U5ZjcwdzY4OTVMT3hXY01aOU9tM2k0bTF6c1pnS1I1bHV5UGZDNmc1ajVBNE9CRmotTjdYRTJLdmJfaDBJckhLYlZXbWVnMjVGOFg5UTJJRF9GNWFOTGN6VkFoSXVmUEgtWmljOFVjX2Z1OEdZRkdoQjZRWVZpZWYyQ2RyXzdNMVNZa3lKSDZXS2E1S09UMEViRjhGS25iY0dTVThVMmVIUF9qQTBNNm5xSHZocTFNQ1pQRzI2RjVPU3pTSTVKUkllTzNxNlZCeE5QSzVOMl8wc3owaWQ0cnp5V2dlX1pHTDRlV1JEOXZBM3RmMVZkLTlldWsyOUVKNnNyQUhrU3hBcGpoVUhZdG9vU3BXRzJlMTRiZHVlSFhLVVJaT1YyMVJsU3hZNHdJVWdvSHQ2TW0xOXczeEJzVU1fNzl2M2dibXptRXJ2d25ZV0hKNEpodVFpNUpOeklrYVB5Z2NqaDJRT1VWaG1Ra1QtUE9KYVRkUmd0SW8xVy1WTmVkV3VnTVNQbXJpSVVBczR2VHByU2F6X2t2TE5xSDFEa3gtd01GbEJLaElIRzNBVVJIT1UwcDRHYXRBaE1DLU9wZF9FdmxYM3phSnJVNV9EZUJIeXllMFdKemxTN3FsZ0NrM2x4QklLZkRsV0FrWUVXcHVrdzFtbS1tYU1XSV9XM0liQWNOOWJqdEx5Ym9oRmZLeDdzcjBtbnRDWXBJd0NtMjlUaDFZN1BQ?oc=5
+・台北馬拉松2.8萬人開跑！巴林女將破紀錄封后，張芷瑄衛冕國內冠軍（JUKSY 街星）
+  https://www.juksy.com/article/159817
+[LINE] 推播成功
