@@ -1,2 +1,51 @@
 [插圖庫] 本次處理 0 張，可用 29 張
-今天（2026-12-29）已推播過，略過。如需重推請用 force。
+[運動筆記] 解析到 154 場賽事
+[跑者廣場] 解析到 122 場賽事
+[國內報名] 合併後共 188 場（跑者廣場補進 34 場運動筆記沒有的）
+[Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
+[RSS 失敗] google https://news.google.com/rss/search?q=trail+running+UTMB+when%3A2d&hl=en-US&gl=US&ceid=US:e… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=trail+running+UTMB+when%3A2d&hl=en-US&gl=US&ceid=US:en
+[國外] 候選 60 則（其中報名／抽籤類 10 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
+[LLM] gemini/gemini-flash-latest 第 3 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；60 秒後重試
+[LLM] gemini 模型 gemini-flash-latest 持續失敗，換下一個
+[LLM] gemini 模型 gemini-2.5-flash 無法使用，換下一個
+[LLM] gemini / gemini-flash-lite-latest
+[LLM] gemini / gemini-flash-latest
+[國內] 候選 60 則（其中報名／抽籤類 5 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini / gemini-flash-latest
+[封面] 今天的插圖：020_海岸燈塔.jpg（插圖庫共 29 張，本輪已用 13 張）
+[Flex] 20,371 bytes
+
+===== 國內新開放報名（0 場，顯示 0）=====
+
+===== 國外新開放報名（0 場）=====
+
+===== 新聞 國外 3／國內 3 =====
+・2027揚州半程馬拉松開放全球報名（Yonhap News Agency）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBRWXhuM2VtTlctQlU3alRxb21RbGxncEJvU3ZMODFRcWR5QUFvVjY3cldaSnFTSUxJazYyelpVeVM3ZHJEXzFsaTBMWEVsSWN5d2dqRENJUTNRTklRenA1eEdvdkxUNF81NWZQRHNzZ3Y0bXBMdS1hZk1TRUhweFU?oc=5
+・網紅造假破3小時完賽成績，遭臺北馬拉松祭出禁賽處分（Canadian Running Magazine）
+  https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmVKTFR3Wmw1a0F4LXQxVm1UT0VILWFtWEk4N1VBT3BmY0hzOEp4UnF6R283LTJPMk1UdmFhUHExNHFFVktfRnlUNnZIUHM0Z1piNEtYRDloU3NtY0lUcEFETWxaWlh5WjN2QWdMSkJJXzZFcjk4dWxQNEdidzM1QzlqZVMycWtsU3dIVW1JbmNXejQwbFNpX0RHQ1hxclB6YVU5WlVxRlJKREhUNUE?oc=5
+・奪得100公里超馬冠軍卻因缺少充電線遭取消資格（Runner's World）
+  https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOVBQODJCbm5aV29KZjBNejBfTHg4WktMUmY3Yms4d1hQaFJkWUdxVnh2dUtUNGMwOFZsUkJGUFR4VG1kQ3YxWUFzcnBSVms4Wl9iRDBIenN3S0lhWWMxdmltUHdxRnllWGFrYzJ3RXdXQVpHMU9BR3dqYnhKZURid08tSUZ6bThCbDFr?oc=5
+・草帽海賊團集結！2027航海王路跑「艾爾帕布冒險篇」正式開報 限量喬巴造型抱枕等你收藏（緯來體育台）
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YWk83RFZ6U1B4cE0yYmVqNlZucVdZendkUVFfMDJQMlA5SkhUREJmR2NKSE5VS1VOY1hJMjJiRE1TVUloTXVQc25yb1A4SWpyQWNvTWdwYnlhNnpkV1E?oc=5
+・從許績勝到簡子傑：一項紀錄的交棒，一個長跑新世代的開始（Yahoo運動）
+  https://news.google.com/rss/articles/CBMi8wJBVV95cUxQU1JwTzhaSmhKaDcxYzMxNExfN0l6eXUwNS1NenRnMXUzamZsZ3VVc1NWTTd1Ull0SGk5NTdGOE83d3J2enpQMWp6aVVnZ3NlRlVSdDNEQUxaLXNwUWp3Q0FSRG1xeThoLWlkQ0p3Q0xHZngxZ2FKOGtLdW5tRGFOejUxV0pod19TbFZSVG96cTNyQTBQUVdEaExYemRwWE5HRUFhbmJmeXpDRWlkYWVPbm95VDAtaGIzazJtTEVsUVZvTTBqU001cmFlT0Z5ZlIxY0tXMEJrT2RlajQ3bTJnUHhBalJJb3dtM29PeVhVdENrcjdPUTZNaXpSLWVNWlFIZEMyZkNYZk1DdjNUQ3VSYjExMk1tOG5IcFJ6RkxiR0E2UnhaOElqRVFYdHd6Rm5ya1Y2cDl0dG8wTUczZEhDR1JHcVNoa1VBVWR1MTlwMjdWSTZuMm1ramJ6bWdmSWNSM2FYM0lZZzVHemFfYnB0dW5Pdw?oc=5
+・【專訪】初馬破三到臺灣 ITRA 綜合指數破800分第一人！越野新秀黃鈺翔將競技視為一場無止盡的修練（運動筆記）
+  https://news.google.com/rss/articles/CBMigwVBVV95cUxPdHg4TzFBd0wyeHJfLXdWcHdtU1cxdHhGTGxGTkloamZlbHp5M1pJSlNaRHVpbHVFajFqdEwzenY1eWxzMVZpcnRPUHlLOHpScEkzeHJRQTBkNHJ1dFJXZklFQmdZLWhMS0UxSDdWMzBoZXgzaW1LWXpJTE16RlFNcXpSNVZ5NkdhMW9uS0pYYTkxVUkyaDhVY1NsVmV2cTBndVBRWjB4c2t1SS1KWVpyVTJCVFVTNWZIYWY2N3FtZW1NYVVNZjZhdExvSVZIZVhCZ1lTajZkcVhaSVBkS2pTZkYxOEJ6eTRodjQzdlRhX0NuX2FmejlTajJIb0dsU2F1Mm1Lelh4blU3cnFCVWktVkVPM0stX2dBYVY5MGktNGo0YVRJNXF3eG9nQnVWTkMzYjBuVWEyLWZYbGUtRHY3cjdaeXlJTHRrNFhCUWlJc3lXVXBRcDVLcWlyWTNOU2FBZFV4Z2hGQXVlWm1pSE1ueEZHeDNmajBxVnZLdjBCSmFBUC11Q2pnX1h2QXhEYkZvVTdiWEpDLTVJWC1fWkNuNnp3Ym9zdURfaXQ0QXRXcHRNWEN3UldWSEF4ZzFaV1V0X1NvaTQzTkRrS0hyVWgtckR4cnpyVzhENVNTRkNfNjJvYk1nY0VuM0NxeTNwdjRuaG1Mb1REbU5vODB6cFBWTTJpUUtsTW1FTlZsb0liSlB5SnA1ZV8yUXo5TWpKdW1WTEQwTkNBUGRjRHB0azU2WGpmemZDVW5mdWhIRXFWME1ObHFPbGF6Y2Jpcks4S1JHMXRNV0l6NV9WS1ZsODROUVNuUkpSc1NPOVlaNjh6OXhjaXhnN28wMmo2SVRCOGhLdXln?oc=5
+[LINE] 推播成功
