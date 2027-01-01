@@ -1,2 +1,55 @@
 [插圖庫] 本次處理 0 張，可用 29 張
-今天（2027-01-01）已推播過，略過。如需重推請用 force。
+[運動筆記] 解析到 158 場賽事
+[跑者廣場] 解析到 125 場賽事
+[國內報名] 合併後共 193 場（跑者廣場補進 35 場運動筆記沒有的）
+[Ahotu] 已關閉（INCLUDE_FOREIGN_RACES = False），國外報名改由新聞頁呈現
+[RSS 失敗] google https://news.google.com/rss/search?q=trail+running+UTMB+when%3A2d&hl=en-US&gl=US&ceid=US:e… 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=trail+running+UTMB+when%3A2d&hl=en-US&gl=US&ceid=US:en
+[國外] 候選 60 則（其中報名／抽籤類 11 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini/gemini-flash-latest 第 2 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；30 秒後重試
+[LLM] gemini / gemini-flash-latest
+[國內] 候選 60 則（其中報名／抽籤類 6 則）
+[LLM] gemini/gemini-flash-latest 第 1 次失敗：HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ag；15 秒後重試
+[LLM] gemini / gemini-flash-latest
+[LLM] gemini / gemini-flash-latest
+[封面] 今天的插圖：010_補給站.jpg（插圖庫共 29 張，本輪已用 16 張）
+[Flex] 20,084 bytes
+
+===== 國內新開放報名（1 場，顯示 1）=====
+・[新上架・報名中] 2027 寵愛友善運動節｜116/03/14（日）｜彰化縣｜21K/12K/5K/3K｜報名 12/31 18:00 ～ 02/10 23:59
+  https://running.biji.co/index.php?q=competition&act=info&cid=13311&subtitle=2027+%E5%AF%B5%E6%84%9B%E5%8F%8B%E5%96%84%E9%81%8B%E5%8B%95%E7%AF%80
+
+===== 國外新開放報名（0 場）=====
+
+===== 新聞 國外 3／國內 3 =====
+・第50屆底特律自由新聞馬拉松報名不到一天即售罄，創下賽事新紀錄（Facebook）
+  https://news.google.com/rss/articles/CBMi3wFBVV95cUxObHdSWElnWVd3UnF4X0ZtVFFObC1XV0oybnF5emZPZWk5UmxzaS1wVEt3R3U2cFZmNllfSlVHT1djWld5Mkg2S3ZUdjRUbGVEbEFqTmtBM2V6b0R2amJzUDYyOUdoZEdraU1sNll1UzB5WGJvNlJhMlJKMDd2ZHdOSHJRQ0stdXl0RHM5M0dsRGkzVV9BM2hSOXBZYkpwU19COHlvaTI2YURxc2FFaFJtdWh5dHkzaFZJMktWZmhQVGx4OWhJQjBST3F2NXZ1TTIweG5DaHFuaDZ6alBMUU5z?oc=5
+・里茲半程馬拉松將於5月回歸，現已開放報名（Ilkley Gazette）
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGE0cW1sYVV6X1AwSWJMcktmeFpyUkNxaW5kNEdKVDc1Wjd6Nm96aWtnYzhHX3NlRHN3QUlLdEF3ZUZDc3Q4WVd1TV9KRXJGcXJYTnlzNGI1U1pWNkJ2NGMxdU1KWTVhdnNlMmtKNGJfdnhZcXNYTExFYjdxTW9qVURkRFZVX3Y2aXMzZ1JwWjZ2a0d2OEtzQmF2dnFteEtQ?oc=5
+・約米夫·肯潔查表示他的馬拉松夢想是跑出1:57（Marathon Handbook）
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02emlQT01ET1VrMDBHNi12RHNsdEZ0NWp3T3k3clNhRFJ0MGNhOHQ2VUd2eU8xX1IwbWU3S3lqWGk0VXVJQkdZQkNBdEFIbVpCSTB6QmhLUVM1ZGplOGRYYkY5Z1c1NVk?oc=5
+・2027跑者必看！渣打馬、國道馬接力登場 年初4大路跑時間一次看（NOWnews今日新聞）
+  https://www.nownews.com/news/6905381
+・2027金門馬拉松期間公車部分路線調整改道或停駛（蕃新聞）
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWbjRrT3VKODd4dzU2N2NrRVcyb0U3LTU2cW1IdTBqTGduVnhWSzFuaXVRc0dMZVJTS3I5aldNV0tDTGswVnBqOHd3VkZFQnBLLUE?oc=5
+・台北馬拉松韓網紅DOGON LEE「切西瓜」遭抓包！10個感應點沒紀錄，成績取消還禁賽！（JUKSY KOL）
+  https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WeHplT0M3SHBELVZTRWtkLTNUME9wRVNlUEFnS2U3aWo2d3FWUGtFVDNRTXNHUFdJa0dWQU1SMGpnSVBIaVUySHVHYTY?oc=5
+[LINE] 推播成功
